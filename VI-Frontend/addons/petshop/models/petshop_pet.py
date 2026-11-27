@@ -317,8 +317,8 @@ class PetshopPet(models.Model):
         Pet = self.env['petshop.pet']
         Species = self.env['petshop.species']
 
-        # Group alive pets by gender using read_group
-        gender_groups = Pet.read_group(
+        # Group alive pets by gender using formatted_read_group
+        gender_groups = Pet.formatted_read_group(
             domain=[('is_alive', '=', True)],
             fields=['gender'],
             groupby=['gender'],
