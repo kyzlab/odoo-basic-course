@@ -14,4 +14,20 @@
         font-weight: 600;
         color: #495057;
     }
+
+    // Exercise 2: step selector
+    .petshop_counter_step {
+        width: auto;
+        min-width: 80px;
+    }
+
+    // Exercise 4: history list
+    .petshop_counter_history {
+        margin: 8px 0 0;
+        padding-left: 18px;
+        font-size: 13px;
+        color: #6c757d;
+
+        .text-muted { list-style: none; margin-left: -18px; }
+    }
 }

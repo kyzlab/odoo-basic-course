@@ -2,10 +2,24 @@
 <templates xml:space="preserve">
     <t t-name="petshop.PetStateBadge">
         <!--
-            t-att-class: nối chuỗi class tĩnh với màu động từ badgeConfig.
-            Bootstrap badge classes: badge bg-success, badge bg-danger, etc.
+            EXERCISE 2: editable badge.
+            While "editing" and not readonly → render a <select> dropdown.
+            Click on the badge (when not readonly) → switch to the dropdown.
         -->
-        <span t-att-class="'badge rounded-pill bg-' + badgeConfig.color">
+        <select t-if="state.editing"
+            class="form-select form-select-sm pet_state_badge_select"
+            t-on-change="onSelectChange"
+            t-on-blur="stopEditing">
+            <option t-foreach="stateOptions" t-as="opt" t-key="opt.value"
+                t-att-value="opt.value"
+                t-att-selected="opt.value === currentValue"
+                t-esc="opt.label"/>
+        </select>
+        <span t-else=""
+            t-att-class="'badge rounded-pill bg-' + badgeConfig.color
+                + (!props.readonly ? ' pet_state_badge_editable' : '')"
+            t-att-title="props.readonly ? '' : 'Click to change'"
+            t-on-click="startEditing">
             <t t-esc="badgeConfig.label"/>
         </span>
     </t>

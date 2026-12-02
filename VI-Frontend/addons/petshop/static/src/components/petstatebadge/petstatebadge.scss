@@ -1,0 +1,22 @@
+.badge.rounded-pill {
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    padding: 0.35em 0.65em;
+    white-space: nowrap;
+    &.bg-success::before { content: "✅ "; }
+    &.bg-danger::before { content: "🤒 "; }
+    &.bg-warning { color: #212529 !important; }
+    &.bg-warning::before { content: "⏳ "; }
+    &.bg-info::before { content: "🏷️ "; }
+    &.bg-secondary::before { content: "🗑️ "; opacity: 0.85; }
+}
+
+/* EXERCISE 2: editable state badge */
+.pet_state_badge_editable {
+    cursor: pointer;
+}
+
+.pet_state_badge_select {
+    width: auto;
+    display: inline-block;
+}

@@ -19,13 +19,15 @@ export class MyTableWidget extends Component {
             if (val && typeof val === 'object' && 'display_name' in val) {
                 val = val.display_name;
             }
-            if (val === false || val === undefined || val === null) continue;
+            // EXERCISE 1: skip fields with value false, null, "", or 0
+            if (!val || val === '0') continue;
             rows.push({ key, value: String(val) });
         }
 
         this.state = useState({
             title: 'Pet Information',   // will be updated by server
             rows,
+            summary: '',                // EXERCISE 2: one-line summary from the server
         });
 
         // onWillStart: async hook, runs BEFORE first render.
@@ -43,6 +45,21 @@ export class MyTableWidget extends Component {
             } catch (err) {
                 console.warn('MyTableWidget: server call failed', err);
                 // keep default title on error
+            }
+
+            // EXERCISE 2: fetch the pet summary from the server and render it
+            // as a separate row in the table (skipped for unsaved records).
+            const resId = this.props.record && this.props.record.resId;
+            if (resId) {
+                try {
+                    this.state.summary = await this.orm.call(
+                        'petshop.pet',      // model name
+                        'get_pet_summary',  // Python method name
+                        [resId],            // positional args: record id
+                    );
+                } catch (err) {
+                    console.warn('MyTableWidget: get_pet_summary failed', err);
+                }
             }
         });
     }

@@ -33,6 +33,10 @@
             'petshop/static/src/components/mytable/*',   # add this line
             'petshop/static/src/components/petstatebadge/*',   # add this line
             'petshop/static/src/components/dashboard/*',   # add this line
+            'petshop/static/src/components/petbadge/*',
+            'petshop/static/src/components/petgenderbadge/*',
+            'petshop/static/src/components/petalivebadge/*',
+            'petshop/static/src/components/species_dashboard/*',
         ],
     },
     'demo': [],

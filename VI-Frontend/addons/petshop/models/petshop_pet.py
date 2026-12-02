@@ -19,6 +19,7 @@ class PetshopPet(models.Model):
     state = fields.Selection([
         ('available', 'Available'),
         ('reserved', 'Reserved'),
+        ('vaccinated', 'Vaccinated'),
         ('sick', 'Sick'),
         ('quarantine', 'Quarantine'),
         ('sold', 'Sold'),
@@ -309,6 +310,20 @@ class PetshopPet(models.Model):
         """Return title for MyTable widget. Called from JS via ORM service."""
         return f'🐾 Petshop → {value}'
 
+    def get_pet_summary(self):
+        """EXERCISE (MyTable 2): Return a one-line summary of the pet
+        (name, species, age). Called from JS via ORM service.
+        Must be public (no underscore prefix) to be callable remotely."""
+        self.ensure_one()
+        species = self.species_id.name or 'unknown'
+        return f'{self.name} — {species} — {self.age} y.o.'
+
+    def get_pet_name(self):
+        """EXERCISE (MyTable 3): Return the pet name for the PetBadge widget.
+        Public method, called from JS via ORM service."""
+        self.ensure_one()
+        return self.name
+
     @api.model
     def get_dashboard_stats(self):
         """Return aggregated statistics for the Petshop Dashboard.
@@ -328,6 +343,7 @@ class PetshopPet(models.Model):
             'total_pets': Pet.search_count([]),
             'alive_pets': Pet.search_count([('is_alive', '=', True)]),
             'sick_pets': Pet.search_count([('state', '=', 'sick')]),
+            'vaccinated_pets': Pet.search_count([('state', '=', 'vaccinated')]),  # EXERCISE 1
             'species_count': Species.search_count([]),
             'by_gender': [
                 {

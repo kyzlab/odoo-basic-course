@@ -4,7 +4,13 @@
         <!-- o_action: Odoo full-page action wrapper -->
         <div class="petshop_dashboard o_action p-4">
 
-            <h3 class="mb-4">🐾 Petshop Dashboard</h3>
+            <!-- EXERCISE 2: header with a Refresh button -->
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="mb-0">🐾 Petshop Dashboard</h3>
+                <button class="btn btn-outline-primary btn-sm" t-on-click="onRefreshClick">
+                    ↺ Refresh
+                </button>
+            </div>
 
             <!-- Loading spinner -->
             <div t-if="state.loading" class="text-center py-5">
@@ -13,9 +19,9 @@
             </div>
 
             <t t-else="">
-                <!-- Stat cards row -->
-                <div class="row g-3 mb-4">
-                    <div class="col-md-3">
+                <!-- Stat cards row (EXERCISE 1: + Vaccinated card) -->
+                <div class="row justify-content-center g-3 mb-4">
+                    <div class="col-md-2">
                         <div class="card shadow-sm text-center">
                             <div class="card-body">
                                 <div class="fs-2 fw-bold text-primary"><t t-esc="state.totalPets"/></div>
@@ -23,7 +29,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-md-3">
+                    <div class="col-md-2">
                         <div class="card shadow-sm text-center">
                             <div class="card-body">
                                 <div class="fs-2 fw-bold text-success"><t t-esc="state.alivePets"/></div>
@@ -31,15 +37,27 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-md-3">
-                        <div class="card shadow-sm text-center">
+                    <!-- EXERCISE 3: Sick card is clickable → filtered list view -->
+                    <div class="col-md-2">
+                        <div class="card shadow-sm text-center petshop_dashboard_clickable"
+                            title="Show sick pets"
+                            t-on-click="onSickCardClick">
                             <div class="card-body">
                                 <div class="fs-2 fw-bold text-danger"><t t-esc="state.sickPets"/></div>
                                 <div class="text-muted small">Sick</div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-md-3">
+                    <!-- EXERCISE 1: Vaccinated card -->
+                    <div class="col-md-2">
+                        <div class="card shadow-sm text-center">
+                            <div class="card-body">
+                                <div class="fs-2 fw-bold text-info"><t t-esc="state.vaccinatedPets"/></div>
+                                <div class="text-muted small">Vaccinated</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-2">
                         <div class="card shadow-sm text-center">
                             <div class="card-body">
                                 <div class="fs-2 fw-bold text-warning"><t t-esc="state.speciesCount"/></div>

@@ -1,12 +1,34 @@
 <templates xml:space="preserve">
     <t t-name="petshop.Counter">
         <div class="petshop_counter">
-            <p>🐾 Counter: <strong><t t-esc="state.value"/></strong></p>
+            <!-- EXERCISE 1: red when below today's number, green when above -->
+            <p>
+                🐾 Counter:
+                <strong t-att-class="{'text-danger': isBelowToday, 'text-success': isAboveToday}">
+                    <t t-esc="state.value"/>
+                </strong>
+            </p>
             <div class="btn-group">
-                <button class="btn btn-secondary" t-on-click="decrement">−</button>
-                <button class="btn btn-primary"   t-on-click="increment">＋</button>
+                <!-- EXERCISE 3: buttons disabled when min/max is reached -->
+                <button class="btn btn-secondary" t-att-disabled="atMin" t-on-click="decrement">−</button>
+                <button class="btn btn-primary"   t-att-disabled="atMax" t-on-click="increment">＋</button>
                 <button class="btn btn-light"     t-on-click="reset">↺ Reset</button>
             </div>
+            <!-- EXERCISE 2: step selector (1, 5, 10) -->
+            <select class="form-select form-select-sm petshop_counter_step"
+                title="Increment/decrement step"
+                t-on-change="onStepChange">
+                <option value="1"  t-att-selected="state.step === 1">Step 1</option>
+                <option value="5"  t-att-selected="state.step === 5">Step 5</option>
+                <option value="10" t-att-selected="state.step === 10">Step 10</option>
+            </select>
+            <!-- EXERCISE 4: the 5 most recent values -->
+            <ul class="petshop_counter_history">
+                <li t-foreach="state.history.slice(-5).reverse()" t-as="hist" t-key="hist_index">
+                    <t t-esc="hist"/>
+                </li>
+                <li t-if="!state.history.length" class="text-muted">No history yet</li>
+            </ul>
         </div>
     </t>
 </templates>

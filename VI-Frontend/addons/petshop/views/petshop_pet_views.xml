@@ -30,8 +30,11 @@
                             <field name="is_alive"/>
                         </div>
                         <group>
-                            <widget name="counter"/>
+                            <!-- EXERCISE 3 (Counter): min/max props disable the −/+ buttons -->
+                            <widget name="counter" min="0" max="3000000"/>
                             <widget name="mytable"/> <!-- ADD THIS LINE -->
+                            <!-- EXERCISE 3 (MyTable): badge with the pet name fetched from the server -->
+                            <widget name="petbadge"/>
                         </group>
                         <!-- ... group, notebook below -->
                         <group name="basic_info" string="Basic Information">
@@ -137,7 +140,10 @@
                     <field name="gender"/>
                     <field name="weight"/>
                     <field name="mother_id"/>
-                    <field name="is_alive"/>
+                    <!-- EXERCISE 1 (Field Widget): gender as ♂/♀ badge -->
+                    <field name="gender" widget="pet_gender_badge" optional="show"/>
+                    <!-- EXERCISE 3 (Field Widget): is_alive as Alive/Deceased badge -->
+                    <field name="is_alive" widget="pet_alive_badge" optional="show"/>
                     <!-- <field name="state"/> -->
                     <field name="state" widget="pet_state_badge" optional="show"/>
                 </list>

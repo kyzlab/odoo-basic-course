@@ -21,6 +21,11 @@
                             <td><t t-esc="row.value"/></td>
                         </tr>
                     </t>
+                    <!-- EXERCISE 2: separate row with the summary from the server -->
+                    <tr t-if="state.summary">
+                        <td>Summary</td>
+                        <td><t t-esc="state.summary"/></td>
+                    </tr>
                 </tbody>
             </table>
         </div>

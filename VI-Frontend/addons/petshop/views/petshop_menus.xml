@@ -12,5 +12,17 @@
             parent="petshop.menu_petshop"
             action="action_petshop_dashboard"
             sequence="1"/>
+
+        <!-- EXERCISE 4: second client action — Species Stats -->
+        <record id="action_petshop_species_dashboard" model="ir.actions.client">
+            <field name="name">Species Stats</field>
+            <field name="tag">petshop.species_dashboard</field>
+        </record>
+
+        <menuitem id="menu_petshop_species_dashboard"
+            name="Species Stats"
+            parent="petshop.menu_petshop"
+            action="action_petshop_species_dashboard"
+            sequence="2"/>
     </data>
 </odoo>
