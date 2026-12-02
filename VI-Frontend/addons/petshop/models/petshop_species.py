@@ -28,8 +28,8 @@ class PetshopSpecies(models.Model):
 
         habitat_groups = Species.formatted_read_group(
             domain=[('id', '!=', False)],
-            fields=['environment'],
             groupby=['environment'],
+            aggregates=['__count']
         )
         env_labels = dict(self._fields['environment'].selection)
 

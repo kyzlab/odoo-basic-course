@@ -335,8 +335,8 @@ class PetshopPet(models.Model):
         # Group alive pets by gender using formatted_read_group
         gender_groups = Pet.formatted_read_group(
             domain=[('is_alive', '=', True)],
-            fields=['gender'],
             groupby=['gender'],
+            aggregates=['__count']
         )
 
         return {
