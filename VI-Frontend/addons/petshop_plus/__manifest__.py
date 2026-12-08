@@ -19,13 +19,11 @@
         'point_of_sale._assets_pos': [
             # 'petshop_plus/static/src/xml/pos_category_templates.xml',   # Solution 1 (disabled)
             'petshop_plus/static/src/css/pos_category.css',               # Solution 2: CSS
-            'petshop_plus/static/src/js/pos_store.js',   # <- add this line
+            'petshop_plus/static/src/js/pos_store.js',   # <- add this line, # Exercise 3: patch blocking search keywords shorter than 2 chars
             # Exercise 1: CSS color for the selected category
             'petshop_plus/static/src/css/pos_category_selected.css',
             # Exercise 2: QWeb template adding "*" after the category name
             'petshop_plus/static/src/xml/pos_category_star.xml',
-            # Exercise 3: patch blocking search keywords shorter than 2 chars
-            'petshop_plus/static/src/js/pos_store_short_keyword.js',
         ],
     },
     'installable': True,

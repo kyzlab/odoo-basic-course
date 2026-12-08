@@ -13,6 +13,16 @@ patch(PosStore.prototype, {
         // 1. Pre-processing: runs BEFORE the original logic
         console.log("[petshop_plus] Going to search ...", searchWord);
 
+        /*
+        * Exercise 3: block short search keywords.
+        * If the search word is shorter than 2 characters, return an empty array
+        * instead of calling the original method.
+        */
+        // Keyword too short: skip the original method and return no results
+        if (searchWord.length < 2) {
+            return [];
+        }
+
         // 2. Call the original method; ...arguments forwards all parameters unchanged
         const result = super.getProductsBySearchWord(...arguments);
 
