@@ -17,7 +17,7 @@
                         <button name="action_update_feed_time" type="object"
                             string="Feed" class="oe_highlight"/>
                         <!--<field name="state" widget="statusbar"/>-->
-                        <field name="state" widget="pet_state_badge" readonly="1"/>
+                        <field name="state" widget="pet_state_badge" readonly="0"/>
                     </header>
                     <sheet>
                         <field name="image" widget="image" class="oe_avatar"/>

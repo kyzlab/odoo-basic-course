@@ -3,8 +3,10 @@
     'summary': 'Extension module for Petshop',
     'author': 'course.minhng.info',
     'version': '19.0.0.1',
-    # point_of_sale: required to extend the POS frontend (lesson 6)
-    'depends': ['petshop', 'point_of_sale'],   # required: depends on petshop
+    'depends': [
+        'petshop',
+        'point_of_sale',    # <- add: required to extend POS frontend
+    ],   # required: depends on petshop
     'data': [
         'security/ir.model.access.csv',
         'views/petshop_pet_views.xml',   # <- add view file
@@ -15,6 +17,9 @@
     # must be declared here, otherwise it is never loaded
     'assets': {
         'point_of_sale._assets_pos': [
+            # 'petshop_plus/static/src/xml/pos_category_templates.xml',   # Solution 1 (disabled)
+            'petshop_plus/static/src/css/pos_category.css',               # Solution 2: CSS
+            'petshop_plus/static/src/js/pos_store.js',   # <- add this line
             # Exercise 1: CSS color for the selected category
             'petshop_plus/static/src/css/pos_category_selected.css',
             # Exercise 2: QWeb template adding "*" after the category name
