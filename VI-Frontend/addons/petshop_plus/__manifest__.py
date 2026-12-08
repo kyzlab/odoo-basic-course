@@ -17,6 +17,7 @@
         'point_of_sale._assets_pos': [
             # 'petshop_plus/static/src/xml/pos_category_templates.xml',   # Solution 1 (disabled)
             'petshop_plus/static/src/css/pos_category.css',               # Solution 2: CSS
+            'petshop_plus/static/src/js/pos_store.js',   # <- add this line
         ],
     },
     'installable': True,
