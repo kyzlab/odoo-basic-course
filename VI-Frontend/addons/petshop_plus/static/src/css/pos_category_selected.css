@@ -1,0 +1,14 @@
+/*
+ * Exercise 1: change the text color of the currently selected category
+ * in the POS category bar.
+ *
+ * The original template (point_of_sale.CategorySelector) only adds a dimming
+ * class (opacity-75, and opacity-50 on some builds) to the UNSELECTED
+ * categories. The selected category is the button without that dimming
+ * class, so :not() targets it exactly.
+ */
+
+button.category-button:not(.opacity-75):not(.opacity-50) span {
+    color: #a24689;
+    font-weight: bold;
+}
