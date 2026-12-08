@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <!--
+        t-inherit-mode="extension": modify the original template in place.
+        No t-name is required in this mode.
+    -->
+    <t t-inherit="point_of_sale.CategorySelector" t-inherit-mode="extension">
+        <!-- Select the span that holds the category name -->
+        <xpath expr="//button[contains(@class, 'category-button')]//span" position="attributes">
+            <!-- add="..." appends to the existing class list instead of overwriting it -->
+            <attribute name="class" add="fw-bolder text-decoration-underline" separator=" "/>
+        </xpath>
+    </t>
+</templates>
