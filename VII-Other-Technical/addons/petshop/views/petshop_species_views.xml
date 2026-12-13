@@ -17,7 +17,8 @@
                                 <field name="environment"/>
                             </group>
                             <group>
-                                <field name="pet_ids" widget="many2many_tags"/>
+                                <!-- EXERCISE: hide the pets list from everyone below Manager (Admin sees it too via implied group) -->
+                                <field name="pet_ids" widget="many2many_tags" groups="petshop.group_species_manager"/>
                             </group>
                         </group>
                     </sheet>

@@ -2,7 +2,12 @@ id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
 access_pet_user,access_pet_user,model_petshop_pet,petshop.group_petshop_user,1,0,0,0
 access_pet_manager,access_pet_manager,model_petshop_pet,petshop.group_petshop_manager,1,1,1,0
 access_pet_director,access_pet_director,model_petshop_pet,petshop.group_petshop_super_manager,1,1,1,1
-access_petshop_species,access_petshop_species,model_petshop_species,base.group_user,1,1,1,1
+access_species_user,access_species_user,model_petshop_species,petshop.group_petshop_user,1,0,0,0
+access_species_manager,access_species_manager,model_petshop_species,petshop.group_petshop_manager,1,1,1,1
+access_petshop_species,access_petshop_species,model_petshop_species,base.group_user,1,0,0,0
+access_petshop_species_user,access_petshop_species_user,model_petshop_species,petshop.group_species_user,1,0,0,0
+access_petshop_species_manager,access_petshop_species_manager,model_petshop_species,petshop.group_species_manager,1,1,0,0
+access_petshop_species_admin,access_petshop_species_admin,model_petshop_species,petshop.group_species_admin,1,1,1,1
 access_petshop_cage,access_petshop_cage,model_petshop_cage,base.group_user,1,1,1,1
 access_petshop_pet_meal,access_petshop_pet_meal,model_petshop_pet_meal,base.group_user,1,1,1,1
 access_petshop_vaccine,access_petshop_vaccine,model_petshop_vaccine,base.group_user,1,1,1,1
