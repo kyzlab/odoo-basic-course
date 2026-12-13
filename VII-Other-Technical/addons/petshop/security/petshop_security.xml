@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Application category shown in Settings > Users & Companies > Groups -->
+        <record id="module_category_petshop" model="ir.module.category">
+            <field name="name">Petshop</field>
+            <field name="sequence">20</field>
+        </record>
+
+        <!-- Staff: read-only access -->
+        <record id="group_petshop_user" model="res.groups">
+            <field name="name">Petshop Staff</field>
+            <field name="category_id" ref="module_category_petshop"/>
+            <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+        </record>
+
+        <!-- Manager: inherits all Staff rights, adds write and create -->
+        <record id="group_petshop_manager" model="res.groups">
+            <field name="name">Petshop Manager</field>
+            <field name="category_id" ref="module_category_petshop"/>
+            <field name="implied_ids" eval="[(4, ref('petshop.group_petshop_user'))]"/>
+        </record>
+
+        <!-- Director: inherits all Manager rights, adds unlink -->
+        <record id="group_petshop_super_manager" model="res.groups">
+            <field name="name">Petshop Director</field>
+            <field name="category_id" ref="module_category_petshop"/>
+            <field name="implied_ids" eval="[(4, ref('petshop.group_petshop_manager'))]"/>
+        </record>
+
+        <!-- Record rule: Manager sees only pets they created -->
+        <record id="rule_petshop_manager_own_pets" model="ir.rule">
+            <field name="name">Petshop Manager - Own pets only</field>
+            <field name="model_id" ref="model_petshop_pet"/>
+            <field name="domain_force">['|', ('create_uid', '=', user.id), ('create_uid', '=', False)]</field>
+            <field name="groups" eval="[(4, ref('petshop.group_petshop_manager'))]"/>
+        </record>
+
+        <!-- Record rule: Staff sees only alive pets (read only) -->
+        <record id="rule_petshop_user_alive_only" model="ir.rule">
+            <field name="name">Petshop Staff - Alive pets only</field>
+            <field name="model_id" ref="model_petshop_pet"/>
+            <field name="domain_force">[('is_alive', '=', True)]</field>
+            <field name="groups" eval="[(4, ref('petshop.group_petshop_user'))]"/>
+            <field name="perm_read" eval="1"/>
+            <field name="perm_write" eval="0"/>
+            <field name="perm_create" eval="0"/>
+            <field name="perm_unlink" eval="0"/>
+        </record>
+    </data>
+</odoo>
