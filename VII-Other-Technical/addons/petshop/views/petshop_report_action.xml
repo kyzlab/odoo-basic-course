@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <report
+            id="action_report_petshop_pet"
+            model="petshop.pet"
+            string="Pet Report"
+            report_type="qweb-pdf"
+            name="petshop.report_petshop_pet"
+            file="petshop.report_petshop_pet"
+        />
+        <!-- Same template as the PDF action, only report_type differs -->
+        <report
+            id="action_report_petshop_pet_html"
+            model="petshop.pet"
+            string="Pet Report (HTML)"
+            report_type="qweb-html"
+            name="petshop.report_petshop_pet"
+            file="petshop.report_petshop_pet"
+        />
+    </data>
+</odoo>

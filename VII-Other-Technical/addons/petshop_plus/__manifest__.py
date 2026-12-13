@@ -12,6 +12,7 @@
         'views/petshop_pet_views.xml',   # <- add view file
         'views/petshop_species_views.xml',
         'views/petshop_cage_views.xml',
+        'views/report_petshop_pet_inherit.xml',   # add vaccine info to the pet PDF report
     ],
     # POS has its own asset bundle; every file extending the POS frontend
     # must be declared here, otherwise it is never loaded

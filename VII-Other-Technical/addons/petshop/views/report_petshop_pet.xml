@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="report_petshop_pet_document">
+            <t t-set="o" t-value="o.with_context(lang=lang)"/>
+            <div style="padding:24px; font-family:Arial,sans-serif;">
+                <h2>🐾 <span t-field="o.name"/></h2>
+                <hr/>
+                <table style="width:100%; border-collapse:collapse;">
+                    <tr><td style="font-weight:bold; width:35%;">Species</td>
+                        <td><span t-field="o.species_id"/></td></tr>
+                    <tr><td style="font-weight:bold;">Gender</td>
+                        <td><span t-field="o.gender"/></td></tr>
+                    <tr><td style="font-weight:bold;">Weight (kg)</td>
+                        <td><span t-field="o.weight"/></td></tr>
+                    <tr><td style="font-weight:bold;">Age</td>
+                        <td><span t-field="o.age"/></td></tr>
+                    <tr><td style="font-weight:bold;">Is Alive</td>
+                        <td>
+                            <t t-if="o.is_alive">[✓] Yes</t>
+                            <t t-else="">[X] No</t>
+                        </td></tr>
+                </table>
+            </div>
+        </template>
+
+        <template id="report_petshop_pet">
+            <t t-call="web.html_container">
+                <t t-foreach="docs" t-as="o">
+                    <t t-set="lang" t-value="o.create_uid.lang"/>
+                    <t t-call="petshop.report_petshop_pet_document" t-lang="lang"/>
+                </t>
+            </t>
+        </template>
+    </data>
+</odoo>
