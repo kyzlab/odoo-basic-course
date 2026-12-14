@@ -19,6 +19,7 @@
         'security/ir.model.access.csv',
         #'data/petshop_data.xml',          # ← sample data records
         'views/report_petshop_pet.xml',      # QWeb template BEFORE the report action
+        'views/report_petshop_species.xml',  # EXERCISE (Report 1): species QWeb template
         'views/petshop_report_action.xml',   # Report action AFTER
         'views/petshop_pet_views.xml',       # ← declare view
         'views/petshop_species_views.xml',   # ← declare view

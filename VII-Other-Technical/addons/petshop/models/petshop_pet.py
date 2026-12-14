@@ -26,6 +26,11 @@ class PetshopPet(models.Model):
         ('removed', 'Removed'),
     ], string='State', default='available')
     image = fields.Binary('Image', attachment=True, help='Pet photo')
+    # EXERCISE (Report 2): 128px variant used by the PDF report template.
+    # fields.Image auto-resizes on write; a non-stored compute keeps `image`
+    # as the single source of truth and adds no extra DB column.
+    image_128 = fields.Image('Image (128px)', max_width=128, max_height=128,
+                             compute='_compute_image_128')
     weight = fields.Float('Weight (kg)')
     weight_pound = fields.Float('Weight (lbs)')
     introduction = fields.Html('Introduction (EN)')
@@ -147,6 +152,10 @@ class PetshopPet(models.Model):
             else:
                 record.age = 0
         
+    def _compute_image_128(self):
+        for record in self:
+            record.image_128 = record.image
+
     # --------------------
     # | Field validation |
     # --------------------

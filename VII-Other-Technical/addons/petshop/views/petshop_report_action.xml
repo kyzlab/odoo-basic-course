@@ -1,22 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <data>
-        <report
-            id="action_report_petshop_pet"
-            model="petshop.pet"
-            string="Pet Report"
-            report_type="qweb-pdf"
-            name="petshop.report_petshop_pet"
-            file="petshop.report_petshop_pet"
-        />
+        <!-- The <report> tag is deprecated in Odoo 19 (silently ignored by the
+             XML parser); declare ir.actions.report records instead.
+             binding_model_id + binding_type make the report appear in the
+             Print menu of the target model. -->
+        <record id="action_report_petshop_pet" model="ir.actions.report">
+            <field name="name">Pet Report</field>
+            <field name="model">petshop.pet</field>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">petshop.report_petshop_pet</field>
+            <field name="report_file">petshop.report_petshop_pet</field>
+            <field name="binding_model_id" ref="petshop.model_petshop_pet"/>
+            <field name="binding_type">report</field>
+        </record>
+
         <!-- Same template as the PDF action, only report_type differs -->
-        <report
-            id="action_report_petshop_pet_html"
-            model="petshop.pet"
-            string="Pet Report (HTML)"
-            report_type="qweb-html"
-            name="petshop.report_petshop_pet"
-            file="petshop.report_petshop_pet"
-        />
+        <record id="action_report_petshop_pet_html" model="ir.actions.report">
+            <field name="name">Pet Report (HTML)</field>
+            <field name="model">petshop.pet</field>
+            <field name="report_type">qweb-html</field>
+            <field name="report_name">petshop.report_petshop_pet</field>
+            <field name="report_file">petshop.report_petshop_pet</field>
+            <field name="binding_model_id" ref="petshop.model_petshop_pet"/>
+            <field name="binding_type">report</field>
+        </record>
+
+        <!-- EXERCISE (Report 1): PDF report action for petshop.species -->
+        <record id="action_report_petshop_species" model="ir.actions.report">
+            <field name="name">Species Report</field>
+            <field name="model">petshop.species</field>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">petshop.report_petshop_species</field>
+            <field name="report_file">petshop.report_petshop_species</field>
+            <field name="binding_model_id" ref="petshop.model_petshop_species"/>
+            <field name="binding_type">report</field>
+        </record>
     </data>
 </odoo>
