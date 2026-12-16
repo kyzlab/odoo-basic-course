@@ -54,7 +54,7 @@
                                 </strong>
                                 <div class="mt-1">
                                     <span class="badge rounded-pill text-bg-info">
-                                        <t t-esc="record.environment.value"/>
+                                        <t t-out="record.environment.value"/>
                                     </span>
                                     <span t-if="record.is_rare.raw_value"
                                         class="badge rounded-pill text-bg-warning ms-1">Rare</span>

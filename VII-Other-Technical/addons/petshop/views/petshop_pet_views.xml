@@ -9,13 +9,13 @@
                     <!-- form content here -->
                     <header>
                         <button name="action_report_sickness" type="object"
-                            string="Report Sick" class="oe_default"
+                            string="Report Sick" class="btn-secondary"
                             invisible="state == 'sick'"/>
                         <button name="action_recovered" type="object"
-                            string="Recovered" class="oe_default"
+                            string="Recovered" class="btn-secondary"
                             invisible="state != 'sick'"/>
                         <button name="action_update_feed_time" type="object"
-                            string="Feed" class="oe_highlight"/>
+                            string="Feed" class="btn-primary"/>
                         <!-- Permission: hide the Delete button from everyone except the Director -->
                         <button name="unlink"
                             string="Delete"
@@ -198,28 +198,28 @@
                                     </strong>
                                     <!-- Species and gender as plain text -->
                                     <div class="text-muted small">
-                                        <t t-esc="record.species_id.value"/> ·
-                                        <t t-esc="record.gender.value"/>
+                                        <t t-out="record.species_id.value"/> ·
+                                        <t t-out="record.gender.value"/>
                                     </div>
                                     <div class="mt-1">
                                         <!-- State badge -->
                                         <span t-if="record.state.raw_value=='sick'"
-                                            class="badge rounded-pill text-bg-danger"><t t-esc="record.state.value"/></span>
+                                            class="badge rounded-pill text-bg-danger"><t t-out="record.state.value"/></span>
                                         <span t-elif="record.state.raw_value=='quarantine'"
-                                            class="badge rounded-pill text-bg-warning"><t t-esc="record.state.value"/></span>
+                                            class="badge rounded-pill text-bg-warning"><t t-out="record.state.value"/></span>
                                         <span t-elif="record.state.raw_value=='removed'"
-                                            class="badge rounded-pill text-bg-light"><t t-esc="record.state.value"/></span>
+                                            class="badge rounded-pill text-bg-light"><t t-out="record.state.value"/></span>
                                         <span t-elif="record.state.raw_value=='sold'"
-                                            class="badge rounded-pill text-bg-dark"><t t-esc="record.state.value"/></span>
+                                            class="badge rounded-pill text-bg-dark"><t t-out="record.state.value"/></span>
                                         <span t-elif="record.state.raw_value=='reserved'"
-                                            class="badge rounded-pill text-bg-info"><t t-esc="record.state.value"/></span>
+                                            class="badge rounded-pill text-bg-info"><t t-out="record.state.value"/></span>
                                         <span t-else=""
-                                            class="badge rounded-pill text-bg-success"><t t-esc="record.state.value"/></span>
+                                            class="badge rounded-pill text-bg-success"><t t-out="record.state.value"/></span>
 
                                         <!-- Cage badge — only show when cage assigned -->
                                         <span t-if="record.cage_id.raw_value"
                                             class="badge rounded-pill text-bg-secondary ms-1">
-                                            <t t-esc="record.cage_id.value"/>
+                                            <t t-out="record.cage_id.value"/>
                                         </span>
                                     </div>
                                 </main>

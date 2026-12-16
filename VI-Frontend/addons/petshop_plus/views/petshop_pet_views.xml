@@ -28,7 +28,7 @@
 
                 <!-- Add action button to header -->
                 <xpath expr="//header" position="inside">
-                    <button name="action_open_cage_detail" type="object" string="Open Cage" class="oe_highlight" invisible="not cage_id"/>
+                    <button name="action_open_cage_detail" type="object" string="Open Cage" class="btn-primary" invisible="not cage_id"/>
                 </xpath>
 
                 <!-- Remove mother_name field from view -->

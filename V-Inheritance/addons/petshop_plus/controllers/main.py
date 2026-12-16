@@ -37,7 +37,7 @@ class PetshopControllerOverride(PetshopController):
             if pet.exists():
                 data['is_vaccinated'] = pet.is_vaccinated
                 data['vaccine_note']  = pet.vaccine_note
-            return request.make_json_response(data, status=200)
+            return request.make_json_response(data, status=original.status_code)
         except Exception as e:
             _logger.error(e)
             return original   # fallback to original if anything fails

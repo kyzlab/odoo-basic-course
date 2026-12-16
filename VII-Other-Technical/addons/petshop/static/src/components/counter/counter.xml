@@ -5,7 +5,7 @@
             <p>
                 🐾 Counter:
                 <strong t-att-class="{'text-danger': isBelowToday, 'text-success': isAboveToday}">
-                    <t t-esc="state.value"/>
+                    <t t-out="state.value"/>
                 </strong>
             </p>
             <div class="btn-group">

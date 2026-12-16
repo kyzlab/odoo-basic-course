@@ -24,7 +24,7 @@
                     <div class="col-md-2">
                         <div class="card shadow-sm text-center">
                             <div class="card-body">
-                                <div class="fs-2 fw-bold text-primary"><t t-esc="state.totalPets"/></div>
+                                <div class="fs-2 fw-bold text-primary"><t t-out="state.totalPets"/></div>
                                 <div class="text-muted small">Total Pets</div>
                             </div>
                         </div>
@@ -32,7 +32,7 @@
                     <div class="col-md-2">
                         <div class="card shadow-sm text-center">
                             <div class="card-body">
-                                <div class="fs-2 fw-bold text-success"><t t-esc="state.alivePets"/></div>
+                                <div class="fs-2 fw-bold text-success"><t t-out="state.alivePets"/></div>
                                 <div class="text-muted small">Alive</div>
                             </div>
                         </div>
@@ -43,7 +43,7 @@
                             title="Show sick pets"
                             t-on-click="onSickCardClick">
                             <div class="card-body">
-                                <div class="fs-2 fw-bold text-danger"><t t-esc="state.sickPets"/></div>
+                                <div class="fs-2 fw-bold text-danger"><t t-out="state.sickPets"/></div>
                                 <div class="text-muted small">Sick</div>
                             </div>
                         </div>
@@ -52,7 +52,7 @@
                     <div class="col-md-2">
                         <div class="card shadow-sm text-center">
                             <div class="card-body">
-                                <div class="fs-2 fw-bold text-info"><t t-esc="state.vaccinatedPets"/></div>
+                                <div class="fs-2 fw-bold text-info"><t t-out="state.vaccinatedPets"/></div>
                                 <div class="text-muted small">Vaccinated</div>
                             </div>
                         </div>
@@ -60,7 +60,7 @@
                     <div class="col-md-2">
                         <div class="card shadow-sm text-center">
                             <div class="card-body">
-                                <div class="fs-2 fw-bold text-warning"><t t-esc="state.speciesCount"/></div>
+                                <div class="fs-2 fw-bold text-warning"><t t-out="state.speciesCount"/></div>
                                 <div class="text-muted small">Species</div>
                             </div>
                         </div>
@@ -73,8 +73,8 @@
                     <div class="card-body d-flex gap-4">
                         <t t-foreach="state.byGender" t-as="item" t-key="item.gender">
                             <div class="text-center">
-                                <div class="fs-3 fw-bold"><t t-esc="item.count"/></div>
-                                <div class="text-muted text-capitalize small"><t t-esc="item.gender"/></div>
+                                <div class="fs-3 fw-bold"><t t-out="item.count"/></div>
+                                <div class="text-muted text-capitalize small"><t t-out="item.gender"/></div>
                             </div>
                         </t>
                         <div t-if="state.byGender.length === 0" class="text-muted">
