@@ -9,6 +9,7 @@
     ],   # required: depends on petshop
     'data': [
         'security/ir.model.access.csv',
+        'data/mail_template.xml',         # EXERCISE (Mail 2): welcome email template
         'views/petshop_pet_views.xml',   # <- add view file
         'views/petshop_species_views.xml',
         'views/petshop_cage_views.xml',

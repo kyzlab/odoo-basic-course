@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- EXERCISE (Mail 2): welcome email, auto-sent from the petshop.pet create() override -->
+        <record id="email_template_pet_welcome" model="mail.template">
+            <field name="name">Pet Welcome - Petshop Pet</field>
+            <field name="model_id" ref="petshop.model_petshop_pet"/>
+            <field name="subject">Welcome! {{ object.name }} has been registered</field>
+            <field name="email_to">{{ object.owner_id.email or user.email }}</field>
+            <field name="body_html" type="html">
+                <div>
+                    <p>Dear <t t-out="object.owner_id.name or object.create_uid.name"/>,</p>
+                    <p>Pet <b t-out="object.name"/> (species: <t t-out="object.species_id.name or 'unknown'"/>) has been registered successfully. Welcome!</p>
+                    <p>Best regards,<br/>Petshop Team</p>
+                </div>
+            </field>
+            <field name="email_from">{{ user.email }}</field>
+        </record>
+    </data>
+</odoo>
