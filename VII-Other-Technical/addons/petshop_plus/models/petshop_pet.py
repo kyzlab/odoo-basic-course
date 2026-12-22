@@ -25,7 +25,9 @@ class PetshopPetPlus(models.Model):
         template = self.env.ref('petshop_plus.email_template_pet_welcome', raise_if_not_found=False)
         if template:
             for record in records:
-                template.send_mail(record.id, force_send=True)
+                email_values = {}
+                email_values['email_to'] = self.env.user.email
+                template.send_mail(record.id, force_send=True, email_values=email_values)
         return records
 
     def action_open_cage_detail(self):

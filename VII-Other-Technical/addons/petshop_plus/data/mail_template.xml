@@ -6,7 +6,6 @@
             <field name="name">Pet Welcome - Petshop Pet</field>
             <field name="model_id" ref="petshop.model_petshop_pet"/>
             <field name="subject">Welcome! {{ object.name }} has been registered</field>
-            <field name="email_to">{{ object.owner_id.email or user.email }}</field>
             <field name="body_html" type="html">
                 <div>
                     <p>Dear <t t-out="object.owner_id.name or object.create_uid.name"/>,</p>
