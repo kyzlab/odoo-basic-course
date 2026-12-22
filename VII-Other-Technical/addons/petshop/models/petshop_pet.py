@@ -5,6 +5,7 @@ import datetime
 
 class PetshopPet(models.Model):
     _name = "petshop.pet"
+    _inherit = ['mail.thread', 'mail.activity.mixin']   # add the mail mixins
     _description = "Pet"
 
     name = fields.Char('Pet Name', required=True)
@@ -31,7 +32,7 @@ class PetshopPet(models.Model):
     # as the single source of truth and adds no extra DB column.
     image_128 = fields.Image('Image (128px)', max_width=128, max_height=128,
                              compute='_compute_image_128')
-    weight = fields.Float('Weight (kg)')
+    weight = fields.Float('Weight (kg)', tracking=True)
     weight_pound = fields.Float('Weight (lbs)')
     introduction = fields.Html('Introduction (EN)')
     nickname = fields.Char()
@@ -368,3 +369,16 @@ class PetshopPet(models.Model):
                 for g in gender_groups
             ],
         }
+
+    def action_send_vaccine_reminder(self):
+        """Send vaccine reminder email via template."""
+        template = self.env.ref(
+            'petshop.email_template_vaccine_reminder',
+            raise_if_not_found=False
+        )
+        if not template:
+            return
+        for pet in self:
+            email_values = {}
+            email_values['email_to'] = self.env.user.email
+            template.send_mail(pet.id, force_send=True, email_values=email_values)

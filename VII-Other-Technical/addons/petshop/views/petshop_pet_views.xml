@@ -23,6 +23,11 @@
                             class="btn-danger"
                             groups="petshop.group_petshop_super_manager"/>
                         <!--<field name="state" widget="statusbar"/>-->
+                        <button name="action_send_vaccine_reminder"
+                            type="object"
+                            string="Remind vaccine"
+                            class="btn-primary"
+                            groups="petshop.group_petshop_manager"/>
                         <field name="state" widget="pet_state_badge" readonly="0"/>
                     </header>
                     <sheet>
@@ -124,6 +129,7 @@
                             </page>
                         </notebook>
                     </sheet>
+                    <chatter/>
                 </form>
             </field>
         </record>
