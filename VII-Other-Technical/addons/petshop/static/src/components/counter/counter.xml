@@ -25,7 +25,7 @@
             <!-- EXERCISE 4: the 5 most recent values -->
             <ul class="petshop_counter_history">
                 <li t-foreach="state.history.slice(-5).reverse()" t-as="hist" t-key="hist_index">
-                    <t t-esc="hist"/>
+                    <t t-out="hist"/>
                 </li>
                 <li t-if="!state.history.length" class="text-muted">No history yet</li>
             </ul>

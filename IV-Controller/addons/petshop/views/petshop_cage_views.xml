@@ -75,11 +75,11 @@
                                     <field name="name"/>
                                 </strong>
                                 <div class="text-muted small">
-                                    <t t-esc="record.code.value"/>
+                                    <t t-out="record.code.value"/>
                                 </div>
                                 <div class="mt-2">
                                     <span class="badge rounded-pill text-bg-secondary">
-                                        <t t-esc="record.size.value"/>
+                                        <t t-out="record.size.value"/>
                                     </span>
                                 </div>
                             </div>

@@ -2,7 +2,7 @@
 <templates xml:space="preserve">
     <t t-name="petshop.PetBadge">
         <span class="petshop_pet_badge badge bg-primary">
-            🐾 <t t-esc="state.name || 'New pet'"/>
+            🐾 <t t-out="state.name || 'New pet'"/>
         </span>
     </t>
 </templates>

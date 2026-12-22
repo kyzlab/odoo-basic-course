@@ -2,7 +2,7 @@
 <templates xml:space="preserve">
     <t t-name="petshop.PetAliveBadge">
         <span t-att-class="'badge rounded-pill bg-' + badgeConfig.color">
-            <t t-esc="badgeConfig.label"/>
+            <t t-out="badgeConfig.label"/>
         </span>
     </t>
 </templates>

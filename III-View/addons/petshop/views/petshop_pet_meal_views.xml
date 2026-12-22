@@ -48,17 +48,17 @@
                         <t t-name="card">
                             <div class="oe_kanban_global_click p-3">
                                 <strong class="o_kanban_record_title">
-                                    <t t-esc="record.pet_id.value"/>
+                                    <t t-out="record.pet_id.value"/>
                                 </strong>
                                 <div class="text-muted small">
-                                    <t t-esc="record.product_id.value"/>
+                                    <t t-out="record.product_id.value"/>
                                 </div>
                                 <div class="mt-2">
                                     <span class="badge rounded-pill text-bg-primary">
-                                        <t t-esc="record.volume.value"/> g
+                                        <t t-out="record.volume.value"/> g
                                     </span>
                                     <span class="badge rounded-pill text-bg-light ms-1">
-                                        <t t-esc="record.meal_time.value"/>
+                                        <t t-out="record.meal_time.value"/>
                                     </span>
                                 </div>
                             </div>

@@ -63,7 +63,7 @@
                                 </strong>
                                 <div class="text-muted small mt-1">
                                     <t t-if="record.description.value">
-                                        <t t-esc="record.description.value.length > 80 ? record.description.value.substring(0, 80) + '...' : record.description.value"/>
+                                        <t t-out="record.description.value.length > 80 ? record.description.value.substring(0, 80) + '...' : record.description.value"/>
                                     </t>
                                     <t t-else="">No description</t>
                                 </div>

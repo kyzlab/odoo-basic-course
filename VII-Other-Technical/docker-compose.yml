@@ -19,8 +19,8 @@ services:
       - "10019:8069"
       # - "20019:8072" # live chat
     tty: true
-    command: --
-    # command: --database=VII-Other-Technical --init=petshop --update=petshop --with-demo
+    #command: --
+    command: --database=VII-Other-Technical --init=petshop --update=petshop --with-demo
     environment:
       - HOST=db
       - USER=odoo

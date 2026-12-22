@@ -13,14 +13,14 @@
             <option t-foreach="stateOptions" t-as="opt" t-key="opt.value"
                 t-att-value="opt.value"
                 t-att-selected="opt.value === currentValue"
-                t-esc="opt.label"/>
+                t-out="opt.label"/>
         </select>
         <span t-else=""
             t-att-class="'badge rounded-pill bg-' + badgeConfig.color
                 + (!props.readonly ? ' pet_state_badge_editable' : '')"
             t-att-title="props.readonly ? '' : 'Click to change'"
             t-on-click="startEditing">
-            <t t-esc="badgeConfig.label"/>
+            <t t-out="badgeConfig.label"/>
         </span>
     </t>
 </templates>

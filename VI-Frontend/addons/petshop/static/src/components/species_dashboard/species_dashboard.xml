@@ -22,7 +22,7 @@
                     <div class="col-md-2">
                         <div class="card shadow-sm text-center">
                             <div class="card-body">
-                                <div class="fs-2 fw-bold text-primary"><t t-esc="state.speciesCount"/></div>
+                                <div class="fs-2 fw-bold text-primary"><t t-out="state.speciesCount"/></div>
                                 <div class="text-muted small">Species</div>
                             </div>
                         </div>
@@ -30,7 +30,7 @@
                     <div class="col-md-2">
                         <div class="card shadow-sm text-center">
                             <div class="card-body">
-                                <div class="fs-2 fw-bold text-danger"><t t-esc="state.rareSpecies"/></div>
+                                <div class="fs-2 fw-bold text-danger"><t t-out="state.rareSpecies"/></div>
                                 <div class="text-muted small">Rare Species</div>
                             </div>
                         </div>
@@ -43,8 +43,8 @@
                     <div class="card-body d-flex gap-4">
                         <t t-foreach="state.byHabitat" t-as="item" t-key="item.habitat">
                             <div class="text-center">
-                                <div class="fs-3 fw-bold"><t t-esc="item.count"/></div>
-                                <div class="text-muted small"><t t-esc="item.label"/></div>
+                                <div class="fs-3 fw-bold"><t t-out="item.count"/></div>
+                                <div class="text-muted small"><t t-out="item.label"/></div>
                             </div>
                         </t>
                         <div t-if="state.byHabitat.length === 0" class="text-muted">
