@@ -12,8 +12,8 @@ class PetshopPet(models.Model):
     _inherit = ['mail.thread', 'mail.activity.mixin']   # add the mail mixins
     _description = "Pet"
 
-    name = fields.Char('Pet Name', required=True)
-    description = fields.Text('Description')
+    name = fields.Char('Pet Name', required=True, translate=True)    # translatable
+    description = fields.Text('Description', translate=True)    # translatable
     dob = fields.Date('Date of Birth', required=False)
     gender = fields.Selection([
         ('male',   'Male'),

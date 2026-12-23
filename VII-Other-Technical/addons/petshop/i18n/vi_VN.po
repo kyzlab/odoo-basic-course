@@ -1,0 +1,1122 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* petshop
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260528\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 11:57+0000\n"
+"PO-Revision-Date: 2026-12-23 11:57+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: petshop
+#: model:mail.template,body_html:petshop.email_template_vaccine_reminder
+msgid ""
+"<div>\n"
+"                    <p>Dear customer,</p>\n"
+"                    <p>Pet <b t-out=\"object.name\"/> needs a vaccine shot.</p>\n"
+"                    <p>State: <t t-out=\"object.state\"/></p>\n"
+"                    <p>Best regards,<br/>Petshop Team</p>\n"
+"                </div>\n"
+"            "
+msgstr ""
+"<div>\n"
+"                    <p>Kính gửi quý khách hàng,</p>\n"
+"                    <p>Thú cưng <b t-out=\"object.name\"/> cần được tiêm vaccine.</p>\n"
+"                    <p>Trạng thái: <t t-out=\"object.state\"/></p>\n"
+"                    <p>Trân trọng,<br/>Đội ngũ Petshop</p>\n"
+"                </div>\n"
+"            "
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "A female pet cannot have male children!"
+msgstr "Thú cưng cái không thể có con đực!"
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "A male pet cannot have female children!"
+msgstr "Thú cưng đực không thể có con cái!"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_needaction
+msgid "Action Needed"
+msgstr "Cần hành động"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_ids
+msgid "Activities"
+msgstr "Hoạt động"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Biểu tượng hoạt động ngoại lệ"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_state
+msgid "Activity State"
+msgstr "Trạng thái hoạt động"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Biểu tượng loại hoạt động"
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_pet_add_toy
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_add_toy
+msgid "Add Toy"
+msgstr "Thêm đồ chơi"
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_toy_add_wizard
+msgid "Add Toy to Pet"
+msgstr "Thêm đồ chơi cho thú cưng"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_add_toy
+msgid "Add toy to the selected pet(s)?"
+msgstr "Thêm đồ chơi cho (các) thú cưng đã chọn?"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Additional Info"
+msgstr "Thông tin bổ sung"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+msgid "Administered"
+msgstr "Đã tiêm"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_meal_batch_wizard__meal_time__afternoon
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_meal__meal_time__afternoon
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Afternoon"
+msgstr "Buổi chiều"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__age
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "Age"
+msgstr "Tuổi"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__is_alive
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Alive"
+msgstr "Còn sống"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_meal_form
+msgid "Amount in grams"
+msgstr "Số lượng (gam)"
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_pet_assign_cage
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_assign_cage
+msgid "Assign Cage"
+msgstr "Gán chuồng"
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_cage_assign_wizard
+msgid "Assign Cage to Pets"
+msgstr "Gán chuồng cho thú cưng"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_assign_cage
+msgid "Assign cage to the selected pet(s)?"
+msgstr "Gán chuồng cho (các) thú cưng đã chọn?"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_attachment_count
+msgid "Attachment Count"
+msgstr "Số tệp đính kèm"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__doctor_id
+msgid "Attending Doctor"
+msgstr "Bác sĩ điều trị"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__available
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__available
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+msgid "Available"
+msgstr "Khả dụng"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Basic Information"
+msgstr "Thông tin cơ bản"
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_meal_batch_wizard
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_meal_batch_wizard
+msgid "Batch Create Meals"
+msgstr "Tạo bữa ăn hàng loạt"
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_meal_batch_wizard
+msgid "Batch Create Meals for Pets"
+msgstr "Tạo bữa ăn hàng loạt cho thú cưng"
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_cage
+#: model:ir.model,name:petshop.model_petshop_cage
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__cage_id
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__cage_id
+#: model:ir.ui.menu,name:petshop.menu_petshop_cage
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+msgid "Cage"
+msgstr "Chuồng"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__code
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+msgid "Cage Code"
+msgstr "Mã chuồng"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__name
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+msgid "Cage Name"
+msgstr "Tên chuồng"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_list_view
+msgid "Cages"
+msgstr "Chuồng"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_meal_batch_wizard
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_add_toy
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_assign_cage
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_unlink_toy
+msgid "Cancel"
+msgstr "Hủy"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Children"
+msgstr "Con"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+msgid "Code"
+msgstr "Mã"
+#. module: petshop
+#: model:ir.ui.menu,name:petshop.menu_petshop_configuration
+msgid "Configuration"
+msgstr "Cấu hình"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_add_toy
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_assign_cage
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_unlink_toy
+msgid "Confirm"
+msgstr "Xác nhận"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_meal_batch_wizard
+msgid "Create Meals"
+msgstr "Tạo bữa ăn"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_unlink_wizard__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__create_uid
+msgid "Created by"
+msgstr "Được tạo bởi"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_unlink_wizard__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__create_date
+msgid "Created on"
+msgstr "Được tạo vào"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+msgid "Creation Date"
+msgstr "Ngày tạo"
+#. module: petshop
+#: model:ir.actions.client,name:petshop.action_petshop_dashboard
+#: model:ir.ui.menu,name:petshop.menu_petshop_dashboard
+msgid "Dashboard"
+msgstr "Bảng điều khiển"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__dob
+msgid "Date of Birth"
+msgstr "Ngày sinh"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Delete"
+msgstr "Xóa"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__description
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__description
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__description
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_vaccine_form
+msgid "Description"
+msgstr "Mô tả"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_vaccine_form
+msgid "Details about the vaccine, dosage, schedule..."
+msgstr "Chi tiết về vaccine, liều lượng, lịch tiêm..."
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+msgid "Dimensions"
+msgstr "Kích thước"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_unlink_wizard__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Doctor"
+msgstr "Bác sĩ"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_meal_batch_wizard__meal_time__evening
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_meal__meal_time__evening
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Evening"
+msgstr "Buổi tối"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__father_id
+msgid "Father"
+msgstr "Bố"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Fed Today"
+msgstr "Đã cho ăn hôm nay"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Feed"
+msgstr "Cho ăn"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__gender__female
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__gender__female
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Female"
+msgstr "Cái"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__female_children_ids
+msgid "Female Children"
+msgstr "Con cái"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/mytable/mytable.xml:0
+msgid "Field"
+msgstr "Trường"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_follower_ids
+msgid "Followers"
+msgstr "Người theo dõi"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Người theo dõi (Đối tác)"
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Biểu tượng font awesome, vd. fa-tasks"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__product_id
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__product_id
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_meal_form
+msgid "Food"
+msgstr "Thức ăn"
+#. module: petshop
+#: model:res.groups,comment:petshop.group_species_admin
+msgid "Full access on species, including rare ones."
+msgstr "Truy cập toàn diện vào các loài, bao gồm cả loài hiếm."
+#. module: petshop
+#: model:res.groups,comment:petshop.group_petshop_super_manager
+msgid "Full access, including configuration rights."
+msgstr "Truy cập toàn diện, bao gồm cả quyền cấu hình."
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__gender
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "Gender"
+msgstr "Giới tính"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__environment
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "Habitat"
+msgstr "Môi trường sống"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__has_message
+msgid "Has Message"
+msgstr "Có tin nhắn"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__weight_category__heavy
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__weight_category__heavy
+msgid "Heavy"
+msgstr "Nặng"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__height
+msgid "Height (m)"
+msgstr "Chiều cao (m)"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_unlink_wizard__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__id
+msgid "ID"
+msgstr "ID"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_exception_icon
+msgid "Icon"
+msgstr "Biểu tượng"
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Biểu tượng dùng để chỉ hoạt động ngoại lệ."
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+msgid "Identification"
+msgstr "Nhận dạng"
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Nếu được chọn, các tin nhắn mới cần bạn chú ý."
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Nếu được chọn, một số tin nhắn gặp lỗi khi gửi."
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__image
+msgid "Image"
+msgstr "Hình ảnh"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__image_128
+msgid "Image (128px)"
+msgstr "Hình ảnh (128px)"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_species__environment__sky
+msgid "In the Sky"
+msgstr "Trên không"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "Increment/decrement step"
+msgstr "Bước tăng/giảm"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__introduction
+msgid "Introduction (EN)"
+msgstr "Giới thiệu (EN)"
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "Invalid age: birth year is greater than current year!"
+msgstr "Tuổi không hợp lệ: năm sinh lớn hơn năm hiện tại!"
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "Invalid date of birth!"
+msgstr "Ngày sinh không hợp lệ!"
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "Invalid feed time!"
+msgstr "Giờ cho ăn không hợp lệ!"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+msgid "Is Alive"
+msgstr "Còn sống"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_is_follower
+msgid "Is Follower"
+msgstr "Là người theo dõi"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__feed_time
+msgid "Last Feed Time"
+msgstr "Lần cho ăn cuối"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_unlink_wizard__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật gần nhất bởi"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_unlink_wizard__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật gần nhất vào"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__length
+msgid "Length (m)"
+msgstr "Chiều dài (m)"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__weight_category__light
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__weight_category__light
+msgid "Light"
+msgstr "Nhẹ"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+msgid "Loading statistics…"
+msgstr "Đang tải thống kê…"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__gender__male
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__gender__male
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Male"
+msgstr "Đực"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__male_children_ids
+msgid "Male Children"
+msgstr "Con đực"
+#. module: petshop
+#: model:res.groups,comment:petshop.group_petshop_manager
+msgid "Managing access, excluding delete right."
+msgstr "Quản lý truy cập, không bao gồm quyền xóa."
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__capacity
+msgid "Maximum Pets"
+msgstr "Số thú cưng tối đa"
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_cage__capacity
+msgid "Maximum number of pets this cage can hold."
+msgstr "Số lượng thú cưng tối đa mà chuồng này có thể chứa."
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_pet_meal
+#: model:ir.ui.menu,name:petshop.menu_petshop_pet_meal
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_meal_form
+msgid "Meal"
+msgstr "Bữa ăn"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__meal_time
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__meal_time
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Meal Time"
+msgstr "Giờ ăn"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__meal_ids
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_list_view
+msgid "Meals"
+msgstr "Bữa ăn"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__weight_category__medium
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__weight_category__medium
+msgid "Medium"
+msgstr "Trung bình"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_has_error
+msgid "Message Delivery error"
+msgstr "Lỗi gửi tin nhắn"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_ids
+msgid "Messages"
+msgstr "Tin nhắn"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_meal_batch_wizard__meal_time__midnight
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_meal__meal_time__midnight
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Midnight"
+msgstr "Nửa đêm"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_meal_batch_wizard__meal_time__morning
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_meal__meal_time__morning
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Morning"
+msgstr "Buổi sáng"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__mother_id
+msgid "Mother"
+msgstr "Mẹ"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__mother_name
+msgid "Mother Name"
+msgstr "Tên mẹ"
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "Mother and father cannot be the same animal!"
+msgstr "Mẹ và bố không thể là cùng một con vật!"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Hạn hoạt động của tôi"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__name
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "Name"
+msgstr "Tên"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Hạn hoạt động tiếp theo"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_summary
+msgid "Next Activity Summary"
+msgstr "Tóm tắt hoạt động tiếp theo"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_type_id
+msgid "Next Activity Type"
+msgstr "Loại hoạt động tiếp theo"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__nickname
+msgid "Nickname"
+msgstr "Biệt danh"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+msgid "No data available."
+msgstr "Không có dữ liệu."
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_kanban_view
+msgid "No description"
+msgstr "Không có mô tả"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "No history yet"
+msgstr "Chưa có lịch sử"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "No pets recorded for this species."
+msgstr "Chưa ghi nhận thú cưng nào cho loài này."
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_search_view
+msgid "Normal Species"
+msgstr "Loài thường"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+msgid "Not Administered"
+msgstr "Chưa tiêm"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+msgid "Notes about the cage, materials, location..."
+msgstr "Ghi chú về chuồng, vật liệu, vị trí..."
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Số hành động"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__number_of_children
+msgid "Number of Children"
+msgstr "Số con"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_has_error_counter
+msgid "Number of errors"
+msgstr "Số lỗi"
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Số tin nhắn cần xử lý"
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Số tin nhắn gặp lỗi gửi"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+msgid "Occupied"
+msgstr "Đang sử dụng"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_species__environment__ground
+msgid "On Land"
+msgstr "Trên cạn"
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "Only the Director is permitted to perform bulk deletions!"
+msgstr "Chỉ Giám đốc mới được phép xóa hàng loạt!"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Others"
+msgstr "Khác"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__owner_id
+msgid "Owner"
+msgstr "Chủ sở hữu"
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_pet
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__pet_id
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+msgid "Pet"
+msgstr "Thú cưng"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_meal_form
+msgid "Pet & Schedule"
+msgstr "Thú cưng & Lịch trình"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_kanban_view
+msgid "Pet Avatar"
+msgstr "Ảnh đại diện thú cưng"
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_pet_meal
+msgid "Pet Meal"
+msgstr "Bữa ăn của thú cưng"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__name
+msgid "Pet Name"
+msgstr "Tên thú cưng"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Pet Nick Name"
+msgstr "Biệt danh thú cưng"
+#. module: petshop
+#: model:ir.actions.report,name:petshop.action_report_petshop_pet
+msgid "Pet Report"
+msgstr "Báo cáo thú cưng"
+#. module: petshop
+#: model:ir.actions.report,name:petshop.action_report_petshop_pet_html
+msgid "Pet Report (HTML)"
+msgstr "Báo cáo thú cưng (HTML)"
+#. module: petshop
+#: model:res.groups.privilege,name:petshop.res_groups_privilege_petshop
+msgid "Pet Shop"
+msgstr "Cửa hàng thú cưng"
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_species
+msgid "Pet Species"
+msgstr "Loài thú cưng"
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_vaccine
+msgid "Pet Vaccine"
+msgstr "Vaccine thú cưng"
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__image
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+msgid "Pet photo"
+msgstr "Ảnh thú cưng"
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_pet
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__pet_ids
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__pet_ids
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__pet_ids
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__pet_ids
+#: model:ir.ui.menu,name:petshop.menu_petshop_pet
+#: model:ir.ui.menu,name:petshop.menu_petshop_pet_pet
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_list_minimal_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_list_view
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_vaccine_form
+msgid "Pets"
+msgstr "Thú cưng"
+#. module: petshop
+#: model:ir.module.category,name:petshop.module_category_petshop
+#: model:ir.ui.menu,name:petshop.menu_petshop
+msgid "Petshop"
+msgstr "Petshop"
+#. module: petshop
+#: model:res.groups,name:petshop.group_petshop_super_manager
+msgid "Petshop Director"
+msgstr "Giám đốc Petshop"
+#. module: petshop
+#: model:res.groups,name:petshop.group_petshop_manager
+msgid "Petshop Manager"
+msgstr "Quản lý Petshop"
+#. module: petshop
+#: model:res.groups.privilege,name:petshop.res_groups_privilege_species
+msgid "Petshop Species"
+msgstr "Loài Petshop"
+#. module: petshop
+#: model:res.groups,name:petshop.group_petshop_user
+msgid "Petshop Staff"
+msgstr "Nhân viên Petshop"
+#. module: petshop
+#: model:ir.actions.server,name:petshop.cron_vaccine_reminder_ir_actions_server
+msgid "Petshop: Daily vaccine check"
+msgstr "Petshop: Kiểm tra vaccine hằng ngày"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__quarantine
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__quarantine
+msgid "Quarantine"
+msgstr "Cách ly"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_kanban_view
+msgid "Rare"
+msgstr "Hiếm"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__is_rare
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "Rare Species"
+msgstr "Loài hiếm"
+#. module: petshop
+#: model:res.groups,comment:petshop.group_species_manager
+msgid "Read and write on species, no create or delete."
+msgstr "Đọc và ghi trên loài, không tạo mới hay xóa."
+#. module: petshop
+#: model:res.groups,comment:petshop.group_species_user
+msgid "Read-only access on species."
+msgstr "Truy cập chỉ đọc trên loài."
+#. module: petshop
+#: model:res.groups,comment:petshop.group_petshop_user
+msgid "Read-only access."
+msgstr "Truy cập chỉ đọc."
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Recovered"
+msgstr "Đã hồi phục"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Remind vaccine"
+msgstr "Nhắc tiêm vaccine"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__removed
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__removed
+msgid "Removed"
+msgstr "Đã loại bỏ"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Report Sick"
+msgstr "Báo ốm"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__reserved
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__reserved
+msgid "Reserved"
+msgstr "Đã giữ chỗ"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_user_id
+msgid "Responsible User"
+msgstr "Người phụ trách"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+msgid "Search Cages"
+msgstr "Tìm chuồng"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Search Meals"
+msgstr "Tìm bữa ăn"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Search Pets"
+msgstr "Tìm thú cưng"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_search_view
+msgid "Search Species"
+msgstr "Tìm loài"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+msgid "Search Vaccines"
+msgstr "Tìm vaccine"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_meal_form
+msgid "Select the food product"
+msgstr "Chọn sản phẩm thức ăn"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_meal_form
+msgid "Select the pet receiving this meal"
+msgstr "Chọn thú cưng nhận bữa ăn này"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+msgid "Show sick pets"
+msgstr "Hiển thị thú cưng bị ốm"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__sibling_ids
+msgid "Siblings"
+msgstr "Anh chị em"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__sick
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__sick
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Sick"
+msgstr "Ốm"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__size
+msgid "Size WxHxL"
+msgstr "Kích thước RxCxD"
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__sold
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__sold
+msgid "Sold"
+msgstr "Đã bán"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+#: model:ir.actions.act_window,name:petshop.action_petshop_species
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__species_id
+#: model:ir.ui.menu,name:petshop.menu_petshop_species
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_form_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_list_view
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+msgid "Species"
+msgstr "Loài"
+#. module: petshop
+#: model:res.groups,name:petshop.group_species_admin
+msgid "Species Admin"
+msgstr "Quản trị loài"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_search_view
+msgid "Species Habitat"
+msgstr "Môi trường sống của loài"
+#. module: petshop
+#: model:res.groups,name:petshop.group_species_manager
+msgid "Species Manager"
+msgstr "Quản lý loài"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__species_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__name
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_search_view
+msgid "Species Name"
+msgstr "Tên loài"
+#. module: petshop
+#: model:ir.actions.report,name:petshop.action_report_petshop_species
+msgid "Species Report"
+msgstr "Báo cáo loài"
+#. module: petshop
+#: model:ir.actions.client,name:petshop.action_petshop_species_dashboard
+#: model:ir.ui.menu,name:petshop.menu_petshop_species_dashboard
+msgid "Species Stats"
+msgstr "Thống kê loài"
+#. module: petshop
+#: model:res.groups,name:petshop.group_species_user
+msgid "Species User"
+msgstr "Người dùng loài"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__state
+msgid "State"
+msgstr "Trạng thái"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Status"
+msgstr "Trạng thái"
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Trạng thái dựa trên các hoạt động\n"
+"Quá hạn: Ngày đến hạn đã trôi qua\n"
+"Hôm nay: Hoạt động diễn ra hôm nay\n"
+"Đã lên kế hoạch: Hoạt động trong tương lai."
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "Step 1"
+msgstr "Bước 1"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "Step 10"
+msgstr "Bước 10"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "Step 5"
+msgstr "Bước 5"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/mytable/mytable.xml:0
+msgid "Summary"
+msgstr "Tóm tắt"
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "The father cannot be the animal itself!"
+msgstr "Bố không thể là chính con vật này!"
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "The mother cannot be the animal itself!"
+msgstr "Mẹ không thể là chính con vật này!"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Today"
+msgstr "Hôm nay"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+msgid "Total Pets"
+msgstr "Tổng số thú cưng"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__product_id
+msgid "Toy"
+msgstr "Đồ chơi"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__toy_ids
+msgid "Toys"
+msgstr "Đồ chơi"
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Loại hoạt động ngoại lệ trên bản ghi."
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_species__environment__water
+msgid "Underwater"
+msgstr "Dưới nước"
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_pet_unlink_toy
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_unlink_toy
+msgid "Unlink All Toys"
+msgstr "Gỡ toàn bộ đồ chơi"
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_toy_unlink_wizard
+msgid "Unlink Toys of Pet"
+msgstr "Gỡ đồ chơi của thú cưng"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_unlink_toy
+msgid "Unlink all toys of the selected pet(s)?"
+msgstr "Gỡ toàn bộ đồ chơi của (các) thú cưng đã chọn?"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__vaccinated
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__vaccinated
+msgid "Vaccinated"
+msgstr "Đã tiêm phòng"
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_vaccine
+#: model:ir.ui.menu,name:petshop.menu_petshop_vaccine
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_vaccine_form
+msgid "Vaccine"
+msgstr "Vaccine"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+msgid "Vaccine Name"
+msgstr "Tên vaccine"
+#. module: petshop
+#: model:mail.template,name:petshop.email_template_vaccine_reminder
+msgid "Vaccine Reminder - Petshop Pet"
+msgstr "Nhắc tiêm vaccine - Thú cưng Petshop"
+#. module: petshop
+#: model:mail.template,subject:petshop.email_template_vaccine_reminder
+msgid "Vaccine reminder for {{ object.name }}"
+msgstr "Nhắc tiêm vaccine cho {{ object.name }}"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__vaccine_ids
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_list_view
+msgid "Vaccines"
+msgstr "Vaccine"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/mytable/mytable.xml:0
+msgid "Value"
+msgstr "Giá trị"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__volume
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__volume
+msgid "Volume (g)"
+msgstr "Khối lượng (g)"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__weight
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+msgid "Weight (kg)"
+msgstr "Cân nặng (kg)"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__weight_pound
+msgid "Weight (lbs)"
+msgstr "Cân nặng (lbs)"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__weight_category
+msgid "Weight Category"
+msgstr "Phân loại cân nặng"
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__width
+msgid "Width (m)"
+msgstr "Chiều rộng (m)"
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_cage__size
+msgid "Width (m) x Height (m) x Length (m)"
+msgstr "Chiều rộng (m) x Chiều cao (m) x Chiều dài (m)"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "[X] No"
+msgstr "[X] Không"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "[✓] Yes"
+msgstr "[✓] Có"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_form_view
+msgid "e.g. Cat"
+msgstr "vd. Mèo"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "e.g. Fluffy the Cat"
+msgstr "vd. Mèo Bông"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+msgid "e.g., DOG-01"
+msgstr "vd., CHÓ-01"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+msgid "e.g., Large Dog Kennel"
+msgstr "vd., Chuồng chó lớn"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_vaccine_form
+msgid "e.g., Rabies Vaccine"
+msgstr "vd., Vaccine phòng bệnh dại"
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_kanban_view
+msgid "g"
+msgstr "g"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+msgid "↺ Refresh"
+msgstr "↺ Làm mới"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "↺ Reset"
+msgstr "↺ Đặt lại"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+msgid "🌍 Species by Habitat"
+msgstr "🌍 Loài theo môi trường sống"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "🐾 Counter:"
+msgstr "🐾 Bộ đếm:"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+msgid "🐾 Petshop Dashboard"
+msgstr "🐾 Bảng điều khiển Petshop"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+msgid "🧬 Alive Pets by Gender"
+msgstr "🧬 Thú cưng còn sống theo giới tính"
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+msgid "🧬 Species Stats"
+msgstr "🧬 Thống kê loài"

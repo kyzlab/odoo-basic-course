@@ -11,6 +11,7 @@ class PetshopPetPlus(models.Model):
     # EXERCISE (Mail 1): tracking=True logs value changes of this field in the chatter
     is_vaccinated = fields.Boolean('Vaccinated', default=False, tracking=True)
     vaccine_note  = fields.Char('Vaccine Note', default='')
+    introduction = fields.Html(translate=True)
 
     @api.onchange('is_vaccinated')
     def _onchange_is_vaccinated(self):
