@@ -29,6 +29,9 @@
                 <!-- Add action button to header -->
                 <xpath expr="//header" position="inside">
                     <button name="action_open_cage_detail" type="object" string="Open Cage" class="btn-primary" invisible="not cage_id"/>
+                    <!-- EXERCISE (System Parameters 2): toast with system config values -->
+                    <button name="action_show_system_params" type="object"
+                        string="System Params" class="btn-secondary"/>
                 </xpath>
 
                 <!-- Remove mother_name field from view -->

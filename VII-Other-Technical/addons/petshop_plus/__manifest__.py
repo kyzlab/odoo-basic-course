@@ -14,6 +14,7 @@
         'data/cron_count_alive_pets.xml',          # EXERCISE (Scheduled Action 1): hourly cron
         'data/automation_vaccine_activity.xml',    # EXERCISE (Scheduled Action 2): on_create rule + server action
         'data/cron_vaccine_reminder.xml',   # add this line
+        'data/petshop_parameter_data.xml',  # EXERCISE (System Parameters 1): max pets per cage param
         'views/petshop_pet_views.xml',   # <- add view file
         'views/petshop_species_views.xml',
         'views/petshop_cage_views.xml',
