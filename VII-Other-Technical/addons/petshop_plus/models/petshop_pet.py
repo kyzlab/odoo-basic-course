@@ -1,5 +1,9 @@
+import logging
+
 from odoo import api, fields, models, _
 from odoo.exceptions import ValidationError
+
+_logger = logging.getLogger(__name__)
 
 class PetshopPetPlus(models.Model):
     _inherit = 'petshop.pet'   # same name = extend in-place, same DB table
@@ -40,3 +44,12 @@ class PetshopPetPlus(models.Model):
             'views': [[False, 'form']],
             'res_id': self.cage_id.id,
         }
+
+    @api.model
+    def cron_count_alive_pets(self):
+        """EXERCISE (Scheduled Action 1): hourly cron that counts the alive
+        pets and only writes an info log. Called by the cron record in
+        data/cron_count_alive_pets.xml via model.cron_count_alive_pets()."""
+        alive_count = self.search_count([('is_alive', '=', True)])
+        _logger.info("Petshop cron: alive pets count = %d", alive_count)
+        return True
