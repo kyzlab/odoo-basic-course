@@ -1,0 +1,1757 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* petshop_plus
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260528\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 12:45+0000\n"
+"PO-Revision-Date: 2026-12-23 12:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__supplier_invoice_count
+msgid "# Vendor Bills"
+msgstr ""
+
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.report_petshop_pet_document_inherit
+msgid "<b>Is Vaccinated:</b>"
+msgstr ""
+
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.report_petshop_pet_document_inherit
+msgid "<b>Vaccine Note:</b>"
+msgstr ""
+
+#. module: petshop_plus
+#: model:mail.template,body_html:petshop_plus.email_template_pet_welcome
+msgid ""
+"<div>\n"
+"                    <p>Dear <t t-out=\"object.owner_id.name or object.create_uid.name\"/>,</p>\n"
+"                    <p>Pet <b t-out=\"object.name\"/> (species: <t t-out=\"object.species_id.name or 'unknown'\"/>) has been registered successfully. Welcome!</p>\n"
+"                    <p>Best regards,<br/>Petshop Team</p>\n"
+"                </div>\n"
+"            "
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_species__short_note
+msgid "A brief summary or tagline for this species."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__account_move_count
+msgid "Account Move Count"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_account_payable_id
+msgid "Account Payable"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_account_receivable_id
+msgid "Account Receivable"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_needaction
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_needaction
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__active
+msgid "Active"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__active_lang_count
+msgid "Active Lang Count"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_exception_decoration
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_exception_decoration
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_state
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_state
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_type_icon
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_type_icon
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__type
+msgid "Address Type"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__type_address_label
+msgid "Address Type Description"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__age
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__age
+msgid "Age"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__is_alive
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__is_alive
+msgid "Alive"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__lang
+msgid ""
+"All the emails and documents sent to this contact will be translated in this"
+" language."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__archive_code
+msgid "Archive Code"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__archived_date
+msgid "Archive Date"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__archive_reason
+msgid "Archive Reason"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_attachment_count
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_attachment_count
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__doctor_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__doctor_id
+msgid "Attending Doctor"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__autopost_bills
+msgid "Auto-post bills"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__fiscal_position_id
+msgid "Automatic Fiscal Position"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__autopost_bills
+msgid "Automatically post bills for this trusted partner"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__available_invoice_template_pdf_report_ids
+msgid "Available Invoice Template Pdf Report"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__available_peppol_eas
+msgid "Available Peppol Eas"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__avatar_1920
+msgid "Avatar"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__avatar_1024
+msgid "Avatar 1024"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__avatar_128
+msgid "Avatar 128"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__avatar_256
+msgid "Avatar 256"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__avatar_512
+msgid "Avatar 512"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_species__image
+msgid "Avatar or representative image for this species."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__bank_account_count
+msgid "Bank"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__bank_ids
+msgid "Banks"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__barcode
+msgid "Barcode"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_color__black
+msgid "Black"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__is_blacklisted
+msgid "Blacklist"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__phone_blacklisted
+msgid "Blacklisted Phone is Phone"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_bounce
+msgid "Bounce"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_cage_archive__retirement_reason
+msgid "Brief reason why the cage was retired (e.g., damaged, replaced)."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_color__brown
+msgid "Brown"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_cage
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__cage_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__cage_id
+msgid "Cage"
+msgstr ""
+
+#. module: petshop_plus
+#. odoo-python
+#: code:addons/petshop_plus/models/petshop_pet.py:0
+msgid ""
+"Cage '%(cage)s' cannot hold more than %(max)d pets (currently %(count)d)."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_cage_archive
+msgid "Cage Archive"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__code
+msgid "Cage Code"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__name
+msgid "Cage Name"
+msgstr ""
+
+#. module: petshop_plus
+#. odoo-python
+#: code:addons/petshop_plus/models/petshop_pet.py:0
+msgid "Cage not found!"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__channel_member_ids
+msgid "Channel Member"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__channel_ids
+msgid "Channels"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__is_company
+msgid "Check if the contact is a company, otherwise it is a person"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__employee
+msgid "Check this box if this contact is an Employee."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__city
+msgid "City"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__peppol_eas
+msgid ""
+"Code used to identify the Endpoint for BIS Billing 3.0 and its derivatives.\n"
+"             List available at https://docs.peppol.eu/poacc/billing/3.0/codelist/eas/"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__souvenir_color
+msgid "Color"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__color
+msgid "Color Index"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__commercial_partner_id
+msgid "Commercial Entity"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__ref_company_ids
+msgid "Companies that refers to partner"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__company_id
+msgid "Company"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__company_registry
+msgid "Company ID"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__company_registry_label
+msgid "Company ID Label"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__company_name
+msgid "Company Name"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__commercial_company_name
+msgid "Company Name Entity"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__company_registry_placeholder
+msgid "Company Registry Placeholder"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__company_type
+msgid "Company Type"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__contact_address
+msgid "Complete Address"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__complete_name
+msgid "Complete Name"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__child_ids
+msgid "Contact"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__message_bounce
+msgid "Counter of the number of bounced emails for this contact"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__country_id
+msgid "Country"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__country_code
+msgid "Country Code"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__create_uid
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__create_uid
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__create_uid
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__create_date
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__create_date
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__create_date
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__credit_limit
+msgid "Credit Limit"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__credit_to_invoice
+msgid "Credit To Invoice"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__credit_limit
+msgid "Credit limit specific to this partner."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_stock_customer
+msgid "Customer Location"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_payment_term_id
+msgid "Customer Payment Terms"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__customer_rank
+msgid "Customer Rank"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__dob
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__dob
+msgid "Date of Birth"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_cage_archive__retirement_date
+msgid "Date when the cage was retired from active use."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__days_sales_outstanding
+msgid "Days Sales Outstanding (DSO)"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_pet_archive__archive_reason__deceased
+msgid "Deceased"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__trust
+msgid "Degree of trust you have in this debtor"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__description
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__description
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__description
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_species__description
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_species_form_view_plus_inherit
+msgid "Description"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__display_invoice_edi_format
+msgid "Display Invoice Edi Format"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__display_invoice_template_pdf_report_id
+msgid "Display Invoice Template Pdf Report"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage__display_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__display_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet__display_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__display_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__display_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_species__display_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__duplicate_bank_partner_ids
+msgid "Duplicate Bank Partner"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__partner_share
+msgid ""
+"Either customer (not a user), either shared user. Indicated the current "
+"partner is a customer without access or with a limited access created for "
+"sharing data."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__email
+msgid "Email"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__employee
+msgid "Employee"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__employee_code
+msgid "Employee Code"
+msgstr ""
+
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_species_form_view_plus_inherit
+msgid "Enter detailed characteristics and care notes for this species..."
+msgstr ""
+
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_pet_form_view_plus_inherit
+msgid "Etc"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__father_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__father_id
+msgid "Father"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__female_children_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__female_children_ids
+msgid "Female Children"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__phone_sanitized
+msgid ""
+"Field used to store sanitized phone number. Helps speeding up searches and "
+"comparisons."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__fiscal_country_codes
+msgid "Fiscal Country Codes"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__fiscal_country_group_codes
+msgid "Fiscal Country Group Codes"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_account_position_id
+msgid "Fiscal Position"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__fiscal_position_id
+msgid ""
+"Fiscal positions are used to adapt taxes and accounts for particular "
+"customers or sales orders/invoices. The default value comes from the "
+"customer."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_follower_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_follower_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_partner_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_partner_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__activity_type_icon
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__activity_type_icon
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__email_formatted
+msgid "Format email address \"Name <email@domain>\""
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__email_formatted
+msgid "Formatted Email"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__global_location_number
+msgid "GLN"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__gender
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__gender
+msgid "Gender"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__partner_latitude
+msgid "Geo Latitude"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__partner_longitude
+msgid "Geo Longitude"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__global_location_number
+msgid "Global Location Number"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__has_message
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__has_message
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__height
+msgid "Height (m)"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__hire_date
+msgid "Hire Date"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage__id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet__id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_species__id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__id
+msgid "ID"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__im_status
+msgid "IM Status"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_exception_icon
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_exception_icon
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__activity_exception_icon
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__activity_exception_icon
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__message_needaction
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__message_needaction
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__message_has_error
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__message_has_sms_error
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__message_has_error
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__message_has_sms_error
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__message_has_error
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__is_blacklisted
+msgid ""
+"If the email address is on the blacklist, the contact won't receive mass "
+"mailing anymore, from any list"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__phone_sanitized_blacklisted
+msgid ""
+"If the sanitized phone number is on the blacklist, the contact won't receive"
+" mass mailing sms anymore, from any list"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__ignore_abnormal_invoice_amount
+msgid "Ignore Abnormal Invoice Amount"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__ignore_abnormal_invoice_date
+msgid "Ignore Abnormal Invoice Date"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__image
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__image
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_species__image
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__image_1920
+msgid "Image"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__image_128
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__image_128
+msgid "Image (128px)"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__image_1024
+msgid "Image 1024"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__image_128
+msgid "Image 128"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__image_256
+msgid "Image 256"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__image_512
+msgid "Image 512"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__phone_blacklisted
+msgid ""
+"Indicates if a blacklisted sanitized phone number is a phone number. Helps "
+"distinguish which number is blacklisted             when there is both a "
+"mobile and phone field in a model."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__industry_id
+msgid "Industry"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__contact_address_inline
+msgid "Inlined Complete Address"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet__introduction
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__introduction
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__introduction
+msgid "Introduction (EN)"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__invoice_edi_format_store
+msgid "Invoice Edi Format Store"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__invoice_emails
+msgid "Invoice Emails"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__invoice_template_pdf_report_id
+msgid "Invoice report"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__invoice_sending_method
+msgid "Invoice sending"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__invoice_ids
+msgid "Invoices"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_is_follower
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_is_follower
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__is_in_call
+msgid "Is In Call"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__is_peppol_edi_format
+msgid "Is Peppol Edi Format"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__is_public
+msgid "Is Public"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__is_ubl_format
+msgid "Is Ubl Format"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__is_company
+msgid "Is a Company"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__function
+msgid "Job Position"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_type__keychain
+msgid "Keychain"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__lang
+msgid "Language"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__feed_time
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__feed_time
+msgid "Last Feed Time"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__write_uid
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__write_uid
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__write_uid
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__write_date
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__write_date
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__write_date
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__length
+msgid "Length (m)"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__main_user_id
+msgid "Main User"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__male_children_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__male_children_ids
+msgid "Male Children"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__capacity
+msgid "Maximum Pets"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_cage_archive__capacity
+msgid "Maximum number of pets this cage can hold."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__meal_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__meal_ids
+msgid "Meals"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_has_error
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_has_error
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__picking_warn_msg
+msgid "Message for Stock Picking"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__mother_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__mother_id
+msgid "Mother"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__mother_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__mother_name
+msgid "Mother Name"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__my_activity_date_deadline
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__my_activity_date_deadline
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__name
+msgid "Name"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_date_deadline
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_date_deadline
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_summary
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_summary
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_type_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_type_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__nickname
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__nickname
+msgid "Nickname"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__email_normalized
+msgid "Normalized Email"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__comment
+msgid "Notes"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_needaction_counter
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_needaction_counter
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__number_of_children
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__number_of_children
+msgid "Number of Children"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_has_error_counter
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_has_error_counter
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__message_needaction_counter
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__message_needaction_counter
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__message_has_error_counter
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__message_has_error_counter
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__offline_since
+msgid "Offline since"
+msgstr ""
+
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_pet_form_view_plus_inherit
+msgid "Open Cage"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__owner_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__owner_id
+msgid "Owner"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__parent_name
+msgid "Parent name"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__partner_company_registry_placeholder
+msgid "Partner Company Registry Placeholder"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__contract_ids
+msgid "Partner Contracts"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__use_partner_credit_limit
+msgid "Partner Limit"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__partner_vat_placeholder
+msgid "Partner Vat Placeholder"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__same_company_registry_partner_id
+msgid "Partner with same Company Registry"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__same_vat_partner_id
+msgid "Partner with same Tax ID"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__payment_token_count
+msgid "Payment Token Count"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__payment_token_ids
+msgid "Payment Tokens"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__peppol_endpoint
+msgid "Peppol Endpoint"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__peppol_eas
+msgid "Peppol e-address (EAS)"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_pet
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__pet_id
+msgid "Pet"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_pet_archive
+msgid "Pet Archive"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__name
+msgid "Pet Name"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_souvenir
+msgid "Pet Souvenir"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_species
+msgid "Pet Species"
+msgstr ""
+
+#. module: petshop_plus
+#: model:mail.template,name:petshop_plus.email_template_pet_welcome
+msgid "Pet Welcome - Petshop Pet"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__image
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__image
+msgid "Pet photo"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__pet_ids
+msgid "Pets"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_staff
+msgid "Petshop Staff"
+msgstr ""
+
+#. module: petshop_plus
+#. odoo-python
+#: code:addons/petshop_plus/models/petshop_pet.py:0
+msgid "Petshop System Parameters"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.actions.server,name:petshop_plus.cron_count_alive_pets_ir_actions_server
+msgid "Petshop: Hourly alive pets counter"
+msgstr ""
+
+#. module: petshop_plus
+#: model:base.automation,name:petshop_plus.rule_notify_on_vaccinated
+msgid "Petshop: Notify when vaccination is completed"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.actions.server,name:petshop_plus.action_notify_on_vaccinated
+msgid "Petshop: Post vaccination message"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.actions.server,name:petshop_plus.action_vaccine_activity_on_create
+msgid "Petshop: Schedule vaccine activity"
+msgstr ""
+
+#. module: petshop_plus
+#: model:base.automation,name:petshop_plus.rule_vaccine_activity_on_create
+msgid "Petshop: Vaccine To-Do on pet creation"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__phone
+msgid "Phone"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__phone_sanitized_blacklisted
+msgid "Phone Blacklisted"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__phone_mobile_search
+msgid "Phone Number"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_type__photo
+msgid "Photo"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_type__plush
+msgid "Plush Toy"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__pos_contact_address
+msgid "PoS Address"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__pos_order_ids
+msgid "Pos Order"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__pos_order_count
+msgid "Pos Order Count"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_product_pricelist
+msgid "Pricelist"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__properties
+msgid "Properties"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__properties_base_definition_id
+msgid "Properties Base Definition"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_inbound_payment_method_line_id
+msgid "Property Inbound Payment Method Line"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_outbound_payment_method_line_id
+msgid "Property Outbound Payment Method Line"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_color__rainbow
+msgid "Rainbow"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__ref
+msgid "Reference"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_pet_archive__archive_reason__rehomed
+msgid "Rehomed"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__parent_id
+msgid "Related Company"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__partner_id
+msgid "Related Partner"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_user_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_user_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__retirement_date
+msgid "Retirement Date"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__retirement_reason
+msgid "Retirement Reason"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__rtc_session_ids
+msgid "Rtc Session"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_has_sms_error
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_has_sms_error
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__user_id
+msgid "Salesperson"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__phone_sanitized
+msgid "Sanitized Number"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__self
+msgid "Self"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__use_partner_credit_limit
+msgid "Set a value greater than 0.0 to activate a credit limit check"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__partner_share
+msgid "Share Partner"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_species__short_note
+msgid "Short Note"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__show_credit_limit
+msgid "Show Credit Limit"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__sibling_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__sibling_ids
+msgid "Siblings"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__signup_type
+msgid "Signup Token Type"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__size
+msgid "Size WxHxL"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_pet_archive__archive_reason__sold
+msgid "Sold"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__species_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__species_id
+msgid "Species"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__species_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__species_name
+msgid "Species Name"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__specific_property_product_pricelist
+msgid "Specific Property Product Pricelist"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__state
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__state
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__state_id
+msgid "State"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__application_statistics
+msgid "Stats"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__activity_state
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__activity_state
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__street
+msgid "Street"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__street2
+msgid "Street2"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__supplier_rank
+msgid "Supplier Rank"
+msgstr ""
+
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_pet_form_view_plus_inherit
+msgid "System Params"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__category_id
+msgid "Tags"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__vat
+msgid "Tax ID"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__vat_label
+msgid "Tax ID Label"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__vat
+msgid ""
+"The Tax Identification Number. Values here will be validated based on the "
+"country format. You can use '/' to indicate that the partner is not subject "
+"to tax."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__property_account_position_id
+msgid ""
+"The fiscal position determines the taxes/accounts used for this contact."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__user_id
+msgid "The internal user in charge of this contact."
+msgstr ""
+
+#. module: petshop_plus
+#. odoo-python
+#: code:addons/petshop_plus/models/petshop_cage.py:0
+msgid ""
+"The number of pets in cage '%(cage)s' (%(pets)d) exceeds its configured "
+"capacity (%(capacity)d)."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__pos_order_count
+msgid "The number of point of sales orders related to this customer"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__company_registry
+msgid ""
+"The registry number of the company. Use it if it is different from the Tax "
+"ID. It must be unique across all partners of a same country"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__property_stock_customer
+msgid ""
+"The stock location used as destination when sending goods to this contact."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__property_stock_supplier
+msgid ""
+"The stock location used as source when receiving goods from this contact."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__main_user_id
+msgid ""
+"There can be several users related to the same partner. When a single user "
+"is needed, this field attempts to find the most appropriate one."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__email_normalized
+msgid ""
+"This field is used to search on email address as the primary email field can"
+" contain more than strictly an email address."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__tz
+msgid "Timezone"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__tz_offset
+msgid "Timezone offset"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__total_invoiced
+msgid "Total Invoiced"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__debit
+msgid "Total Payable"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_species__total_pets
+msgid "Total Pets"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__credit
+msgid "Total Receivable"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__credit
+msgid "Total amount this customer owes you."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__debit
+msgid "Total amount you have to pay to this vendor."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_species__total_pets
+msgid "Total number of pets currently linked to this species."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_type__toy
+msgid "Toy"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__toy_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__toy_ids
+msgid "Toys"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__souvenir_type
+msgid "Type"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__activity_exception_decoration
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__activity_exception_decoration
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__peppol_endpoint
+msgid ""
+"Unique identifier used by the BIS Billing 3.0 and its derivatives, also "
+"known as 'Endpoint ID'."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__barcode
+msgid "Use a barcode to identify this contact."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__property_product_pricelist
+msgid "Used for sales to the current partner"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__user_ids
+msgid "Users"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet__is_vaccinated
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__is_vaccinated
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__is_vaccinated
+msgid "Vaccinated"
+msgstr ""
+
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_pet_form_view_plus_inherit
+msgid "Vaccination"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet__vaccine_note
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__vaccine_note
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__vaccine_note
+msgid "Vaccine Note"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__vaccine_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__vaccine_ids
+msgid "Vaccines"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_stock_supplier
+msgid "Vendor Location"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_supplier_payment_term_id
+msgid "Vendor Payment Terms"
+msgstr ""
+
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_cage_form_view_plus_inherit
+msgid "Verify Capacity"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__website
+msgid "Website Link"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__website_message_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__website_message_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__website_message_ids
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__website_message_ids
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__weight
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__weight
+msgid "Weight (kg)"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__weight_pound
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__weight_pound
+msgid "Weight (lbs)"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__weight_category
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__weight_category
+msgid "Weight Category"
+msgstr ""
+
+#. module: petshop_plus
+#: model:mail.template,subject:petshop_plus.email_template_pet_welcome
+msgid "Welcome! {{ object.name }} has been registered"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__tz
+msgid ""
+"When printing documents and exporting/importing data, time values are computed according to this timezone.\n"
+"If the timezone is not set, UTC (Coordinated Universal Time) is used.\n"
+"Anywhere else, time values are computed according to the time offset of your web client."
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_color__white
+msgid "White"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__width
+msgid "Width (m)"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_cage_archive__size
+msgid "Width (m) x Height (m) x Length (m)"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__zip
+msgid "Zip"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__days_sales_outstanding
+msgid ""
+"[(Total Receivable/Total Revenue) * number of days since the first invoice] "
+"for this customer"
+msgstr ""
+
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.report_petshop_pet_document_inherit
+msgid "[X] No"
+msgstr ""
+
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.report_petshop_pet_document_inherit
+msgid "[✓] Yes"
+msgstr ""
+
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_species_form_view_plus_inherit
+msgid "e.g., Small furry companion"
+msgstr ""
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__invoice_edi_format
+msgid "eInvoice format"
+msgstr ""
+
+#. module: petshop_plus
+#. odoo-python
+#: code:addons/petshop_plus/models/petshop_pet.py:0
+msgid "web.base.url: %(url)s | database.create_date: %(date)s"
+msgstr ""
+
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.report_petshop_pet_document_inherit
+msgid "💉 Vaccine information"
+msgstr ""

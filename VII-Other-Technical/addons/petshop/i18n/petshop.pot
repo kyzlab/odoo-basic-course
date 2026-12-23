@@ -1,0 +1,1333 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* petshop
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260528\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 12:18+0000\n"
+"PO-Revision-Date: 2026-12-23 12:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: petshop
+#: model:mail.template,body_html:petshop.email_template_vaccine_reminder
+msgid ""
+"<div>\n"
+"                    <p>Dear customer,</p>\n"
+"                    <p>Pet <b t-out=\"object.name\"/> needs a vaccine shot.</p>\n"
+"                    <p>State: <t t-out=\"object.state\"/></p>\n"
+"                    <p>Best regards,<br/>Petshop Team</p>\n"
+"                </div>\n"
+"            "
+msgstr ""
+
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "A female pet cannot have male children!"
+msgstr ""
+
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "A male pet cannot have female children!"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_pet_add_toy
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_add_toy
+msgid "Add Toy"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_toy_add_wizard
+msgid "Add Toy to Pet"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_add_toy
+msgid "Add toy to the selected pet(s)?"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Additional Info"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+msgid "Administered"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_meal_batch_wizard__meal_time__afternoon
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_meal__meal_time__afternoon
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Afternoon"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__age
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "Age"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__is_alive
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Alive"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_meal_form
+msgid "Amount in grams"
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_pet_assign_cage
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_assign_cage
+msgid "Assign Cage"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_cage_assign_wizard
+msgid "Assign Cage to Pets"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_assign_cage
+msgid "Assign cage to the selected pet(s)?"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__doctor_id
+msgid "Attending Doctor"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__available
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__available
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+msgid "Available"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Basic Information"
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_meal_batch_wizard
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_meal_batch_wizard
+msgid "Batch Create Meals"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_meal_batch_wizard
+msgid "Batch Create Meals for Pets"
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_cage
+#: model:ir.model,name:petshop.model_petshop_cage
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__cage_id
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__cage_id
+#: model:ir.ui.menu,name:petshop.menu_petshop_cage
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+msgid "Cage"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__code
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+msgid "Cage Code"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__name
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+msgid "Cage Name"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_list_view
+msgid "Cages"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_meal_batch_wizard
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_add_toy
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_assign_cage
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_unlink_toy
+msgid "Cancel"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Children"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+msgid "Code"
+msgstr ""
+
+#. module: petshop
+#: model:ir.ui.menu,name:petshop.menu_petshop_configuration
+msgid "Configuration"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_add_toy
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_assign_cage
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_unlink_toy
+msgid "Confirm"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_meal_batch_wizard
+msgid "Create Meals"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_unlink_wizard__create_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_unlink_wizard__create_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+msgid "Creation Date"
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.client,name:petshop.action_petshop_dashboard
+#: model:ir.ui.menu,name:petshop.menu_petshop_dashboard
+msgid "Dashboard"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__dob
+msgid "Date of Birth"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Delete"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__description
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__description
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__description
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_vaccine_form
+msgid "Description"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_vaccine_form
+msgid "Details about the vaccine, dosage, schedule..."
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+msgid "Dimensions"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_unlink_wizard__display_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Doctor"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_meal_batch_wizard__meal_time__evening
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_meal__meal_time__evening
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Evening"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__father_id
+msgid "Father"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Fed Today"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Feed"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__gender__female
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__gender__female
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Female"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__female_children_ids
+msgid "Female Children"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/mytable/mytable.xml:0
+msgid "Field"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__product_id
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__product_id
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_meal_form
+msgid "Food"
+msgstr ""
+
+#. module: petshop
+#: model:res.groups,comment:petshop.group_species_admin
+msgid "Full access on species, including rare ones."
+msgstr ""
+
+#. module: petshop
+#: model:res.groups,comment:petshop.group_petshop_super_manager
+msgid "Full access, including configuration rights."
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__gender
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "Gender"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__environment
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "Habitat"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__weight_category__heavy
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__weight_category__heavy
+msgid "Heavy"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__height
+msgid "Height (m)"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_unlink_wizard__id
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__id
+msgid "ID"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+msgid "Identification"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__image
+msgid "Image"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__image_128
+msgid "Image (128px)"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_species__environment__sky
+msgid "In the Sky"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "Increment/decrement step"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__introduction
+msgid "Introduction (EN)"
+msgstr ""
+
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "Invalid age: birth year is greater than current year!"
+msgstr ""
+
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "Invalid date of birth!"
+msgstr ""
+
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "Invalid feed time!"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+msgid "Is Alive"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__feed_time
+msgid "Last Feed Time"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_unlink_wizard__write_uid
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage_assign_wizard__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_unlink_wizard__write_date
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__length
+msgid "Length (m)"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__weight_category__light
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__weight_category__light
+msgid "Light"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+msgid "Loading statistics…"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__gender__male
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__gender__male
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Male"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__male_children_ids
+msgid "Male Children"
+msgstr ""
+
+#. module: petshop
+#: model:res.groups,comment:petshop.group_petshop_manager
+msgid "Managing access, excluding delete right."
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__capacity
+msgid "Maximum Pets"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_cage__capacity
+msgid "Maximum number of pets this cage can hold."
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_pet_meal
+#: model:ir.ui.menu,name:petshop.menu_petshop_pet_meal
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_meal_form
+msgid "Meal"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__meal_time
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__meal_time
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Meal Time"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__meal_ids
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_list_view
+msgid "Meals"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__weight_category__medium
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__weight_category__medium
+msgid "Medium"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_meal_batch_wizard__meal_time__midnight
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_meal__meal_time__midnight
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Midnight"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_meal_batch_wizard__meal_time__morning
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_meal__meal_time__morning
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Morning"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__mother_id
+msgid "Mother"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__mother_name
+msgid "Mother Name"
+msgstr ""
+
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "Mother and father cannot be the same animal!"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__name
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "Name"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__nickname
+msgid "Nickname"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+msgid "No data available."
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_kanban_view
+msgid "No description"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "No history yet"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "No pets recorded for this species."
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_search_view
+msgid "Normal Species"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+msgid "Not Administered"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+msgid "Notes about the cage, materials, location..."
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__number_of_children
+msgid "Number of Children"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+msgid "Occupied"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_species__environment__ground
+msgid "On Land"
+msgstr ""
+
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "Only the Director is permitted to perform bulk deletions!"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Others"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__owner_id
+msgid "Owner"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_pet
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__pet_id
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+msgid "Pet"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_meal_form
+msgid "Pet & Schedule"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_kanban_view
+msgid "Pet Avatar"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_pet_meal
+msgid "Pet Meal"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__name
+msgid "Pet Name"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Pet Nick Name"
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.report,name:petshop.action_report_petshop_pet
+msgid "Pet Report"
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.report,name:petshop.action_report_petshop_pet_html
+msgid "Pet Report (HTML)"
+msgstr ""
+
+#. module: petshop
+#: model:res.groups.privilege,name:petshop.res_groups_privilege_petshop
+msgid "Pet Shop"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_species
+msgid "Pet Species"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_vaccine
+msgid "Pet Vaccine"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__image
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+msgid "Pet photo"
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_pet
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__pet_ids
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__pet_ids
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__pet_ids
+#: model:ir.model.fields,field_description:petshop.field_petshop_vaccine__pet_ids
+#: model:ir.ui.menu,name:petshop.menu_petshop_pet
+#: model:ir.ui.menu,name:petshop.menu_petshop_pet_pet
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_list_minimal_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_list_view
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_vaccine_form
+msgid "Pets"
+msgstr ""
+
+#. module: petshop
+#: model:ir.module.category,name:petshop.module_category_petshop
+#: model:ir.ui.menu,name:petshop.menu_petshop
+msgid "Petshop"
+msgstr ""
+
+#. module: petshop
+#: model:res.groups,name:petshop.group_petshop_super_manager
+msgid "Petshop Director"
+msgstr ""
+
+#. module: petshop
+#: model:res.groups,name:petshop.group_petshop_manager
+msgid "Petshop Manager"
+msgstr ""
+
+#. module: petshop
+#: model:res.groups.privilege,name:petshop.res_groups_privilege_species
+msgid "Petshop Species"
+msgstr ""
+
+#. module: petshop
+#: model:res.groups,name:petshop.group_petshop_user
+msgid "Petshop Staff"
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.server,name:petshop.cron_vaccine_reminder_ir_actions_server
+msgid "Petshop: Daily vaccine check"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__quarantine
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__quarantine
+msgid "Quarantine"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_kanban_view
+msgid "Rare"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__is_rare
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "Rare Species"
+msgstr ""
+
+#. module: petshop
+#: model:res.groups,comment:petshop.group_species_manager
+msgid "Read and write on species, no create or delete."
+msgstr ""
+
+#. module: petshop
+#: model:res.groups,comment:petshop.group_species_user
+msgid "Read-only access on species."
+msgstr ""
+
+#. module: petshop
+#: model:res.groups,comment:petshop.group_petshop_user
+msgid "Read-only access."
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Recovered"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Remind vaccine"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__removed
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__removed
+msgid "Removed"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "Report Sick"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__reserved
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__reserved
+msgid "Reserved"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_cage_search_view
+msgid "Search Cages"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Search Meals"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Search Pets"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_search_view
+msgid "Search Species"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+msgid "Search Vaccines"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_meal_form
+msgid "Select the food product"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_meal_form
+msgid "Select the pet receiving this meal"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+msgid "Show sick pets"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__sibling_ids
+msgid "Siblings"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__sick
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__sick
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Sick"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__size
+msgid "Size WxHxL"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__sold
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__sold
+msgid "Sold"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+#: model:ir.actions.act_window,name:petshop.action_petshop_species
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__species_id
+#: model:ir.ui.menu,name:petshop.menu_petshop_species
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_form_view
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_list_view
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+msgid "Species"
+msgstr ""
+
+#. module: petshop
+#: model:res.groups,name:petshop.group_species_admin
+msgid "Species Admin"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_search_view
+msgid "Species Habitat"
+msgstr ""
+
+#. module: petshop
+#: model:res.groups,name:petshop.group_species_manager
+msgid "Species Manager"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__species_name
+#: model:ir.model.fields,field_description:petshop.field_petshop_species__name
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_search_view
+msgid "Species Name"
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.report,name:petshop.action_report_petshop_species
+msgid "Species Report"
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.client,name:petshop.action_petshop_species_dashboard
+#: model:ir.ui.menu,name:petshop.menu_petshop_species_dashboard
+msgid "Species Stats"
+msgstr ""
+
+#. module: petshop
+#: model:res.groups,name:petshop.group_species_user
+msgid "Species User"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__state
+msgid "State"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_search_view
+msgid "Status"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "Step 1"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "Step 10"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "Step 5"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/mytable/mytable.xml:0
+msgid "Summary"
+msgstr ""
+
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "The father cannot be the animal itself!"
+msgstr ""
+
+#. module: petshop
+#. odoo-python
+#: code:addons/petshop/models/petshop_pet.py:0
+msgid "The mother cannot be the animal itself!"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_search_view
+msgid "Today"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+msgid "Total Pets"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_toy_add_wizard__product_id
+msgid "Toy"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__toy_ids
+msgid "Toys"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_pet__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_species__environment__water
+msgid "Underwater"
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_pet_unlink_toy
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_unlink_toy
+msgid "Unlink All Toys"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model,name:petshop.model_petshop_toy_unlink_wizard
+msgid "Unlink Toys of Pet"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_pet_unlink_toy
+msgid "Unlink all toys of the selected pet(s)?"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet__state__vaccinated
+#: model:ir.model.fields.selection,name:petshop.selection__petshop_pet_archive__state__vaccinated
+msgid "Vaccinated"
+msgstr ""
+
+#. module: petshop
+#: model:ir.actions.act_window,name:petshop.action_petshop_vaccine
+#: model:ir.ui.menu,name:petshop.menu_petshop_vaccine
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_vaccine_form
+msgid "Vaccine"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_search_view
+msgid "Vaccine Name"
+msgstr ""
+
+#. module: petshop
+#: model:mail.template,name:petshop.email_template_vaccine_reminder
+msgid "Vaccine Reminder - Petshop Pet"
+msgstr ""
+
+#. module: petshop
+#: model:mail.template,subject:petshop.email_template_vaccine_reminder
+msgid "Vaccine reminder for {{ object.name }}"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__vaccine_ids
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_vaccine_list_view
+msgid "Vaccines"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/mytable/mytable.xml:0
+msgid "Value"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_meal_batch_wizard__volume
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet_meal__volume
+msgid "Volume (g)"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__weight
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+msgid "Weight (kg)"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__weight_pound
+msgid "Weight (lbs)"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_pet__weight_category
+msgid "Weight Category"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,field_description:petshop.field_petshop_cage__width
+msgid "Width (m)"
+msgstr ""
+
+#. module: petshop
+#: model:ir.model.fields,help:petshop.field_petshop_cage__size
+msgid "Width (m) x Height (m) x Length (m)"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "[X] No"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_pet_document
+#: model_terms:ir.ui.view,arch_db:petshop.report_petshop_species_document
+msgid "[✓] Yes"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_species_form_view
+msgid "e.g. Cat"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_form_view
+msgid "e.g. Fluffy the Cat"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+msgid "e.g., DOG-01"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_cage_form
+msgid "e.g., Large Dog Kennel"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.view_petshop_vaccine_form
+msgid "e.g., Rabies Vaccine"
+msgstr ""
+
+#. module: petshop
+#: model_terms:ir.ui.view,arch_db:petshop.petshop_pet_meal_kanban_view
+msgid "g"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+msgid "↺ Refresh"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "↺ Reset"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+msgid "🌍 Species by Habitat"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/counter/counter.xml:0
+msgid "🐾 Counter:"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+msgid "🐾 Petshop Dashboard"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/dashboard/dashboard.xml:0
+msgid "🧬 Alive Pets by Gender"
+msgstr ""
+
+#. module: petshop
+#. odoo-javascript
+#: code:addons/petshop/static/src/components/species_dashboard/species_dashboard.xml:0
+msgid "🧬 Species Stats"
+msgstr ""

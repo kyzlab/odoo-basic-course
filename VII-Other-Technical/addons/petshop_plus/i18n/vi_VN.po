@@ -1,0 +1,1470 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* petshop_plus
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260528\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 12:46+0000\n"
+"PO-Revision-Date: 2026-12-23 12:46+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__supplier_invoice_count
+msgid "# Vendor Bills"
+msgstr "Số hóa đơn nhà cung cấp"
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.report_petshop_pet_document_inherit
+msgid "<b>Is Vaccinated:</b>"
+msgstr "<b>Đã tiêm phòng:</b>"
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.report_petshop_pet_document_inherit
+msgid "<b>Vaccine Note:</b>"
+msgstr "<b>Ghi chú vaccine:</b>"
+#. module: petshop_plus
+#: model:mail.template,body_html:petshop_plus.email_template_pet_welcome
+msgid ""
+"<div>\n"
+"                    <p>Dear <t t-out=\"object.owner_id.name or object.create_uid.name\"/>,</p>\n"
+"                    <p>Pet <b t-out=\"object.name\"/> (species: <t t-out=\"object.species_id.name or 'unknown'\"/>) has been registered successfully. Welcome!</p>\n"
+"                    <p>Best regards,<br/>Petshop Team</p>\n"
+"                </div>\n"
+"            "
+msgstr ""
+"<div>\n"
+"                    <p>Kính gửi <t t-out=\"object.owner_id.name or object.create_uid.name\"/>,</p>\n"
+"                    <p>Thú cưng <b t-out=\"object.name\"/> (loài: <t t-out=\"object.species_id.name or 'unknown'\"/>) đã được đăng ký thành công. Chào mừng!</p>\n"
+"                    <p>Trân trọng,<br/>Đội ngũ Petshop</p>\n"
+"                </div>\n"
+"            "
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_species__short_note
+msgid "A brief summary or tagline for this species."
+msgstr "Tóm tắt ngắn gọn hoặc câu giới thiệu cho loài này."
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__account_move_count
+msgid "Account Move Count"
+msgstr "Số bút toán kế toán"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_account_payable_id
+msgid "Account Payable"
+msgstr "Tài khoản phải trả"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_account_receivable_id
+msgid "Account Receivable"
+msgstr "Tài khoản phải thu"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_needaction
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_needaction
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_needaction
+msgid "Action Needed"
+msgstr "Cần hành động"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__active
+msgid "Active"
+msgstr "Hoạt động"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__active_lang_count
+msgid "Active Lang Count"
+msgstr "Số ngôn ngữ hoạt động"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_ids
+msgid "Activities"
+msgstr "Hoạt động"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_exception_decoration
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_exception_decoration
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Biểu tượng hoạt động ngoại lệ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_state
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_state
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_state
+msgid "Activity State"
+msgstr "Trạng thái hoạt động"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_type_icon
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_type_icon
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Biểu tượng loại hoạt động"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__type
+msgid "Address Type"
+msgstr "Loại địa chỉ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__type_address_label
+msgid "Address Type Description"
+msgstr "Mô tả loại địa chỉ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__age
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__age
+msgid "Age"
+msgstr "Tuổi"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__is_alive
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__is_alive
+msgid "Alive"
+msgstr "Còn sống"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__lang
+msgid ""
+"All the emails and documents sent to this contact will be translated in this"
+" language."
+msgstr "Toàn bộ email và tài liệu gửi cho liên hệ này sẽ được dịch sang ngôn ngữ này."
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__archive_code
+msgid "Archive Code"
+msgstr "Mã lưu trữ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__archived_date
+msgid "Archive Date"
+msgstr "Ngày lưu trữ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__archive_reason
+msgid "Archive Reason"
+msgstr "Lý do lưu trữ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_attachment_count
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_attachment_count
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_attachment_count
+msgid "Attachment Count"
+msgstr "Số tệp đính kèm"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__doctor_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__doctor_id
+msgid "Attending Doctor"
+msgstr "Bác sĩ điều trị"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__autopost_bills
+msgid "Auto-post bills"
+msgstr "Tự động ghi nhận hóa đơn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__fiscal_position_id
+msgid "Automatic Fiscal Position"
+msgstr "Vị thế tài chính tự động"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__autopost_bills
+msgid "Automatically post bills for this trusted partner"
+msgstr "Tự động ghi nhận hóa đơn cho đối tác đáng tin cậy này"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__available_invoice_template_pdf_report_ids
+msgid "Available Invoice Template Pdf Report"
+msgstr "Mẫu báo cáo PDF hóa đơn khả dụng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__available_peppol_eas
+msgid "Available Peppol Eas"
+msgstr "Mã EAS Peppol khả dụng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__avatar_1920
+msgid "Avatar"
+msgstr "Ảnh đại diện"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__avatar_1024
+msgid "Avatar 1024"
+msgstr "Ảnh đại diện 1024"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__avatar_128
+msgid "Avatar 128"
+msgstr "Ảnh đại diện 128"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__avatar_256
+msgid "Avatar 256"
+msgstr "Ảnh đại diện 256"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__avatar_512
+msgid "Avatar 512"
+msgstr "Ảnh đại diện 512"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_species__image
+msgid "Avatar or representative image for this species."
+msgstr "Ảnh đại diện hoặc hình ảnh tiêu biểu cho loài này."
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__bank_account_count
+msgid "Bank"
+msgstr "Ngân hàng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__bank_ids
+msgid "Banks"
+msgstr "Ngân hàng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__barcode
+msgid "Barcode"
+msgstr "Mã vạch"
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_color__black
+msgid "Black"
+msgstr "Đen"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__is_blacklisted
+msgid "Blacklist"
+msgstr "Danh sách đen"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__phone_blacklisted
+msgid "Blacklisted Phone is Phone"
+msgstr "Số nằm trong danh sách đen là số điện thoại bàn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_bounce
+msgid "Bounce"
+msgstr "Email trả về"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_cage_archive__retirement_reason
+msgid "Brief reason why the cage was retired (e.g., damaged, replaced)."
+msgstr "Lý do ngắn gọn khiến chuồng ngừng sử dụng (vd., hư hỏng, thay thế)."
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_color__brown
+msgid "Brown"
+msgstr "Nâu"
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_cage
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__cage_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__cage_id
+msgid "Cage"
+msgstr "Chuồng"
+
+#. module: petshop_plus
+#. odoo-python
+#: code:addons/petshop_plus/models/petshop_pet.py:0
+msgid ""
+"Cage '%(cage)s' cannot hold more than %(max)d pets (currently %(count)d)."
+msgstr "Chuồng '%(cage)s' không thể chứa quá %(max)d thú cưng (hiện có %(count)d)."
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_cage_archive
+msgid "Cage Archive"
+msgstr "Lưu trữ chuồng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__code
+msgid "Cage Code"
+msgstr "Mã chuồng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__name
+msgid "Cage Name"
+msgstr "Tên chuồng"
+#. module: petshop_plus
+#. odoo-python
+#: code:addons/petshop_plus/models/petshop_pet.py:0
+msgid "Cage not found!"
+msgstr "Không tìm thấy chuồng!"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__channel_member_ids
+msgid "Channel Member"
+msgstr "Thành viên kênh"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__channel_ids
+msgid "Channels"
+msgstr "Kênh"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__is_company
+msgid "Check if the contact is a company, otherwise it is a person"
+msgstr "Đánh dấu nếu liên hệ này là công ty, ngược lại là cá nhân"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__employee
+msgid "Check this box if this contact is an Employee."
+msgstr "Đánh dấu ô này nếu liên hệ này là Nhân viên."
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__city
+msgid "City"
+msgstr "Thành phố"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__peppol_eas
+msgid ""
+"Code used to identify the Endpoint for BIS Billing 3.0 and its derivatives.\n"
+"             List available at https://docs.peppol.eu/poacc/billing/3.0/codelist/eas/"
+msgstr ""
+"Mã dùng để xác định Endpoint cho BIS Billing 3.0 và các dẫn xuất của nó.\n"
+"             Danh sách có tại https://docs.peppol.eu/poacc/billing/3.0/codelist/eas/"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__souvenir_color
+msgid "Color"
+msgstr "Màu"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__color
+msgid "Color Index"
+msgstr "Chỉ số màu"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__commercial_partner_id
+msgid "Commercial Entity"
+msgstr "Thực thể thương mại"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__ref_company_ids
+msgid "Companies that refers to partner"
+msgstr "Các công ty tham chiếu đến đối tác"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__company_id
+msgid "Company"
+msgstr "Công ty"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__company_registry
+msgid "Company ID"
+msgstr "Mã số doanh nghiệp"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__company_registry_label
+msgid "Company ID Label"
+msgstr "Nhãn mã số doanh nghiệp"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__company_name
+msgid "Company Name"
+msgstr "Tên công ty"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__commercial_company_name
+msgid "Company Name Entity"
+msgstr "Thực thể tên công ty"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__company_registry_placeholder
+msgid "Company Registry Placeholder"
+msgstr "Gợi ý mã số đăng ký doanh nghiệp"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__company_type
+msgid "Company Type"
+msgstr "Loại hình công ty"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__contact_address
+msgid "Complete Address"
+msgstr "Địa chỉ đầy đủ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__complete_name
+msgid "Complete Name"
+msgstr "Tên đầy đủ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__child_ids
+msgid "Contact"
+msgstr "Liên hệ"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__message_bounce
+msgid "Counter of the number of bounced emails for this contact"
+msgstr "Bộ đếm số email bị trả về của liên hệ này"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__country_id
+msgid "Country"
+msgstr "Quốc gia"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__country_code
+msgid "Country Code"
+msgstr "Mã quốc gia"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__create_uid
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__create_uid
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__create_uid
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__create_uid
+msgid "Created by"
+msgstr "Được tạo bởi"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__create_date
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__create_date
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__create_date
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__create_date
+msgid "Created on"
+msgstr "Được tạo vào"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__credit_limit
+msgid "Credit Limit"
+msgstr "Hạn mức tín dụng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__credit_to_invoice
+msgid "Credit To Invoice"
+msgstr "Ghi có vào hóa đơn"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__credit_limit
+msgid "Credit limit specific to this partner."
+msgstr "Hạn mức tín dụng riêng cho đối tác này."
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__currency_id
+msgid "Currency"
+msgstr "Tiền tệ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_stock_customer
+msgid "Customer Location"
+msgstr "Địa điểm khách hàng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_payment_term_id
+msgid "Customer Payment Terms"
+msgstr "Điều khoản thanh toán của khách hàng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__customer_rank
+msgid "Customer Rank"
+msgstr "Hạng khách hàng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__dob
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__dob
+msgid "Date of Birth"
+msgstr "Ngày sinh"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_cage_archive__retirement_date
+msgid "Date when the cage was retired from active use."
+msgstr "Ngày chuồng ngừng được sử dụng."
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__days_sales_outstanding
+msgid "Days Sales Outstanding (DSO)"
+msgstr "Số ngày phải thu (DSO)"
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_pet_archive__archive_reason__deceased
+msgid "Deceased"
+msgstr "Đã mất"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__trust
+msgid "Degree of trust you have in this debtor"
+msgstr "Mức độ tin tưởng bạn dành cho con nợ này"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__description
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__description
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__description
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_species__description
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_species_form_view_plus_inherit
+msgid "Description"
+msgstr "Mô tả"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__display_invoice_edi_format
+msgid "Display Invoice Edi Format"
+msgstr "Hiển thị định dạng EDI hóa đơn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__display_invoice_template_pdf_report_id
+msgid "Display Invoice Template Pdf Report"
+msgstr "Hiển thị mẫu báo cáo PDF hóa đơn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage__display_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__display_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet__display_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__display_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__display_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_species__display_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__duplicate_bank_partner_ids
+msgid "Duplicate Bank Partner"
+msgstr "Đối tác ngân hàng trùng lặp"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__partner_share
+msgid ""
+"Either customer (not a user), either shared user. Indicated the current "
+"partner is a customer without access or with a limited access created for "
+"sharing data."
+msgstr "Khách hàng (không phải người dùng) hoặc người dùng chia sẻ. Cho biết đối tác hiện tại là khách hàng không có quyền truy cập hoặc có quyền truy cập hạn chế, được tạo ra để chia sẻ dữ liệu."
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__email
+msgid "Email"
+msgstr "Email"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__employee
+msgid "Employee"
+msgstr "Nhân viên"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__employee_code
+msgid "Employee Code"
+msgstr "Mã nhân viên"
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_species_form_view_plus_inherit
+msgid "Enter detailed characteristics and care notes for this species..."
+msgstr "Nhập đặc điểm chi tiết và lưu ý chăm sóc cho loài này..."
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_pet_form_view_plus_inherit
+msgid "Etc"
+msgstr "Vân vân"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__father_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__father_id
+msgid "Father"
+msgstr "Bố"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__female_children_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__female_children_ids
+msgid "Female Children"
+msgstr "Con cái"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__phone_sanitized
+msgid ""
+"Field used to store sanitized phone number. Helps speeding up searches and "
+"comparisons."
+msgstr "Trường dùng để lưu số điện thoại đã chuẩn hóa. Giúp tăng tốc việc tìm kiếm và so sánh."
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__fiscal_country_codes
+msgid "Fiscal Country Codes"
+msgstr "Mã quốc gia tài chính"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__fiscal_country_group_codes
+msgid "Fiscal Country Group Codes"
+msgstr "Mã nhóm quốc gia tài chính"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_account_position_id
+msgid "Fiscal Position"
+msgstr "Vị thế tài chính"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__fiscal_position_id
+msgid ""
+"Fiscal positions are used to adapt taxes and accounts for particular "
+"customers or sales orders/invoices. The default value comes from the "
+"customer."
+msgstr "Vị thế tài chính được dùng để điều chỉnh thuế và tài khoản cho từng khách hàng hoặc đơn bán hàng/hóa đơn cụ thể. Giá trị mặc định được lấy từ khách hàng."
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_follower_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_follower_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_follower_ids
+msgid "Followers"
+msgstr "Người theo dõi"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_partner_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_partner_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Người theo dõi (Đối tác)"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__activity_type_icon
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__activity_type_icon
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Biểu tượng font awesome, vd. fa-tasks"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__email_formatted
+msgid "Format email address \"Name <email@domain>\""
+msgstr "Định dạng địa chỉ email \"Tên <email@domain>\""
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__email_formatted
+msgid "Formatted Email"
+msgstr "Email đã định dạng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__global_location_number
+msgid "GLN"
+msgstr "GLN"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__gender
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__gender
+msgid "Gender"
+msgstr "Giới tính"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__partner_latitude
+msgid "Geo Latitude"
+msgstr "Vĩ độ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__partner_longitude
+msgid "Geo Longitude"
+msgstr "Kinh độ"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__global_location_number
+msgid "Global Location Number"
+msgstr "Mã địa điểm toàn cầu"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__has_message
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__has_message
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__has_message
+msgid "Has Message"
+msgstr "Có tin nhắn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__height
+msgid "Height (m)"
+msgstr "Chiều cao (m)"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__hire_date
+msgid "Hire Date"
+msgstr "Ngày tuyển dụng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage__id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet__id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_species__id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__id
+msgid "ID"
+msgstr "ID"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__im_status
+msgid "IM Status"
+msgstr "Trạng thái nhắn tin"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_exception_icon
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_exception_icon
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_exception_icon
+msgid "Icon"
+msgstr "Biểu tượng"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__activity_exception_icon
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__activity_exception_icon
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Biểu tượng dùng để chỉ hoạt động ngoại lệ."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__message_needaction
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__message_needaction
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Nếu được chọn, các tin nhắn mới cần bạn chú ý."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__message_has_error
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__message_has_sms_error
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__message_has_error
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__message_has_sms_error
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__message_has_error
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Nếu được chọn, một số tin nhắn gặp lỗi khi gửi."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__is_blacklisted
+msgid ""
+"If the email address is on the blacklist, the contact won't receive mass "
+"mailing anymore, from any list"
+msgstr "Nếu địa chỉ email nằm trong danh sách đen, liên hệ này sẽ không còn nhận được email gửi hàng loạt từ bất kỳ danh sách nào"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__phone_sanitized_blacklisted
+msgid ""
+"If the sanitized phone number is on the blacklist, the contact won't receive"
+" mass mailing sms anymore, from any list"
+msgstr "Nếu số điện thoại đã chuẩn hóa nằm trong danh sách đen, liên hệ này sẽ không còn nhận được SMS gửi hàng loạt từ bất kỳ danh sách nào"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__ignore_abnormal_invoice_amount
+msgid "Ignore Abnormal Invoice Amount"
+msgstr "Bỏ qua số tiền hóa đơn bất thường"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__ignore_abnormal_invoice_date
+msgid "Ignore Abnormal Invoice Date"
+msgstr "Bỏ qua ngày hóa đơn bất thường"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__image
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__image
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_species__image
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__image_1920
+msgid "Image"
+msgstr "Hình ảnh"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__image_128
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__image_128
+msgid "Image (128px)"
+msgstr "Hình ảnh (128px)"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__image_1024
+msgid "Image 1024"
+msgstr "Hình ảnh 1024"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__image_128
+msgid "Image 128"
+msgstr "Hình ảnh 128"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__image_256
+msgid "Image 256"
+msgstr "Hình ảnh 256"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__image_512
+msgid "Image 512"
+msgstr "Hình ảnh 512"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__phone_blacklisted
+msgid ""
+"Indicates if a blacklisted sanitized phone number is a phone number. Helps "
+"distinguish which number is blacklisted             when there is both a "
+"mobile and phone field in a model."
+msgstr "Cho biết số điện thoại đã chuẩn hóa bị chặn có phải là số điện thoại bàn hay không. Giúp phân biệt số nào nằm trong danh sách đen             khi model có cả trường điện thoại di động và điện thoại bàn."
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__industry_id
+msgid "Industry"
+msgstr "Ngành nghề"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__contact_address_inline
+msgid "Inlined Complete Address"
+msgstr "Địa chỉ đầy đủ một dòng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet__introduction
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__introduction
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__introduction
+msgid "Introduction (EN)"
+msgstr "Giới thiệu (EN)"
+
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__invoice_edi_format_store
+msgid "Invoice Edi Format Store"
+msgstr "Kho lưu định dạng EDI hóa đơn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__invoice_emails
+msgid "Invoice Emails"
+msgstr "Email hóa đơn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__invoice_template_pdf_report_id
+msgid "Invoice report"
+msgstr "Báo cáo hóa đơn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__invoice_sending_method
+msgid "Invoice sending"
+msgstr "Gửi hóa đơn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__invoice_ids
+msgid "Invoices"
+msgstr "Hóa đơn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_is_follower
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_is_follower
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_is_follower
+msgid "Is Follower"
+msgstr "Là người theo dõi"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__is_in_call
+msgid "Is In Call"
+msgstr "Đang trong cuộc gọi"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__is_peppol_edi_format
+msgid "Is Peppol Edi Format"
+msgstr "Là định dạng EDI Peppol"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__is_public
+msgid "Is Public"
+msgstr "Công khai"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__is_ubl_format
+msgid "Is Ubl Format"
+msgstr "Là định dạng UBL"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__is_company
+msgid "Is a Company"
+msgstr "Là công ty"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__function
+msgid "Job Position"
+msgstr "Chức vụ"
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_type__keychain
+msgid "Keychain"
+msgstr "Keychain"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__lang
+msgid "Language"
+msgstr "Ngôn ngữ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__feed_time
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__feed_time
+msgid "Last Feed Time"
+msgstr "Lần cho ăn cuối"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__write_uid
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__write_uid
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__write_uid
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật gần nhất bởi"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__write_date
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__write_date
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__write_date
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật gần nhất vào"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__length
+msgid "Length (m)"
+msgstr "Chiều dài (m)"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__main_user_id
+msgid "Main User"
+msgstr "Người dùng chính"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__male_children_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__male_children_ids
+msgid "Male Children"
+msgstr "Con đực"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__capacity
+msgid "Maximum Pets"
+msgstr "Số thú cưng tối đa"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_cage_archive__capacity
+msgid "Maximum number of pets this cage can hold."
+msgstr "Số lượng thú cưng tối đa mà chuồng này có thể chứa."
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__meal_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__meal_ids
+msgid "Meals"
+msgstr "Bữa ăn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_has_error
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_has_error
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_has_error
+msgid "Message Delivery error"
+msgstr "Lỗi gửi tin nhắn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__picking_warn_msg
+msgid "Message for Stock Picking"
+msgstr "Tin nhắn cho chứng từ kho"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_ids
+msgid "Messages"
+msgstr "Tin nhắn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__mother_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__mother_id
+msgid "Mother"
+msgstr "Mẹ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__mother_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__mother_name
+msgid "Mother Name"
+msgstr "Tên mẹ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__my_activity_date_deadline
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__my_activity_date_deadline
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Hạn hoạt động của tôi"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__name
+msgid "Name"
+msgstr "Tên"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_date_deadline
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_date_deadline
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Hạn hoạt động tiếp theo"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_summary
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_summary
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_summary
+msgid "Next Activity Summary"
+msgstr "Tóm tắt hoạt động tiếp theo"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_type_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_type_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_type_id
+msgid "Next Activity Type"
+msgstr "Loại hoạt động tiếp theo"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__nickname
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__nickname
+msgid "Nickname"
+msgstr "Biệt danh"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__email_normalized
+msgid "Normalized Email"
+msgstr "Email đã chuẩn hóa"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__comment
+msgid "Notes"
+msgstr "Ghi chú"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_needaction_counter
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_needaction_counter
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Số hành động"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__number_of_children
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__number_of_children
+msgid "Number of Children"
+msgstr "Số con"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_has_error_counter
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_has_error_counter
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_has_error_counter
+msgid "Number of errors"
+msgstr "Số lỗi"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__message_needaction_counter
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__message_needaction_counter
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Số tin nhắn cần xử lý"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__message_has_error_counter
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__message_has_error_counter
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Số tin nhắn gặp lỗi gửi"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__offline_since
+msgid "Offline since"
+msgstr "Ngoại tuyến từ"
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_pet_form_view_plus_inherit
+msgid "Open Cage"
+msgstr "Mở chuồng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__owner_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__owner_id
+msgid "Owner"
+msgstr "Chủ sở hữu"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__parent_name
+msgid "Parent name"
+msgstr "Tên đối tác cha"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__partner_company_registry_placeholder
+msgid "Partner Company Registry Placeholder"
+msgstr "Gợi ý mã số đăng ký doanh nghiệp của đối tác"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__contract_ids
+msgid "Partner Contracts"
+msgstr "Hợp đồng của đối tác"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__use_partner_credit_limit
+msgid "Partner Limit"
+msgstr "Giới hạn đối tác"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__partner_vat_placeholder
+msgid "Partner Vat Placeholder"
+msgstr "Gợi ý mã số thuế của đối tác"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__same_company_registry_partner_id
+msgid "Partner with same Company Registry"
+msgstr "Đối tác trùng mã số đăng ký doanh nghiệp"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__same_vat_partner_id
+msgid "Partner with same Tax ID"
+msgstr "Đối tác trùng mã số thuế"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__payment_token_count
+msgid "Payment Token Count"
+msgstr "Số token thanh toán"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__payment_token_ids
+msgid "Payment Tokens"
+msgstr "Token thanh toán"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__peppol_endpoint
+msgid "Peppol Endpoint"
+msgstr "Endpoint Peppol"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__peppol_eas
+msgid "Peppol e-address (EAS)"
+msgstr "Địa chỉ điện tử Peppol (EAS)"
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_pet
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__pet_id
+msgid "Pet"
+msgstr "Thú cưng"
+
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_pet_archive
+msgid "Pet Archive"
+msgstr "Lưu trữ thú cưng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__name
+msgid "Pet Name"
+msgstr "Tên thú cưng"
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_souvenir
+msgid "Pet Souvenir"
+msgstr "Kỷ vật thú cưng"
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_species
+msgid "Pet Species"
+msgstr "Loài thú cưng"
+
+#. module: petshop_plus
+#: model:mail.template,name:petshop_plus.email_template_pet_welcome
+msgid "Pet Welcome - Petshop Pet"
+msgstr "Chào mừng thú cưng - Thú cưng Petshop"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__image
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__image
+msgid "Pet photo"
+msgstr "Ảnh thú cưng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__pet_ids
+msgid "Pets"
+msgstr "Thú cưng"
+#. module: petshop_plus
+#: model:ir.model,name:petshop_plus.model_petshop_staff
+msgid "Petshop Staff"
+msgstr "Nhân viên Petshop"
+#. module: petshop_plus
+#. odoo-python
+#: code:addons/petshop_plus/models/petshop_pet.py:0
+msgid "Petshop System Parameters"
+msgstr "Tham số hệ thống Petshop"
+#. module: petshop_plus
+#: model:ir.actions.server,name:petshop_plus.cron_count_alive_pets_ir_actions_server
+msgid "Petshop: Hourly alive pets counter"
+msgstr "Petshop: Bộ đếm thú cưng còn sống mỗi giờ"
+#. module: petshop_plus
+#: model:base.automation,name:petshop_plus.rule_notify_on_vaccinated
+msgid "Petshop: Notify when vaccination is completed"
+msgstr "Petshop: Thông báo khi tiêm phòng hoàn tất"
+#. module: petshop_plus
+#: model:ir.actions.server,name:petshop_plus.action_notify_on_vaccinated
+msgid "Petshop: Post vaccination message"
+msgstr "Petshop: Đăng thông báo tiêm phòng"
+#. module: petshop_plus
+#: model:ir.actions.server,name:petshop_plus.action_vaccine_activity_on_create
+msgid "Petshop: Schedule vaccine activity"
+msgstr "Petshop: Lên lịch hoạt động vaccine"
+#. module: petshop_plus
+#: model:base.automation,name:petshop_plus.rule_vaccine_activity_on_create
+msgid "Petshop: Vaccine To-Do on pet creation"
+msgstr "Petshop: Việc cần làm vaccine khi tạo thú cưng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__phone
+msgid "Phone"
+msgstr "Điện thoại"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__phone_sanitized_blacklisted
+msgid "Phone Blacklisted"
+msgstr "Điện thoại nằm trong danh sách đen"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__phone_mobile_search
+msgid "Phone Number"
+msgstr "Số điện thoại"
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_type__photo
+msgid "Photo"
+msgstr "Ảnh"
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_type__plush
+msgid "Plush Toy"
+msgstr "Thú bông"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__pos_contact_address
+msgid "PoS Address"
+msgstr "Địa chỉ POS"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__pos_order_ids
+msgid "Pos Order"
+msgstr "Đơn POS"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__pos_order_count
+msgid "Pos Order Count"
+msgstr "Số đơn POS"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_product_pricelist
+msgid "Pricelist"
+msgstr "Bảng giá"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__properties
+msgid "Properties"
+msgstr "Thuộc tính"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__properties_base_definition_id
+msgid "Properties Base Definition"
+msgstr "Định nghĩa thuộc tính cơ sở"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_inbound_payment_method_line_id
+msgid "Property Inbound Payment Method Line"
+msgstr "Dòng phương thức thanh toán tiền vào"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_outbound_payment_method_line_id
+msgid "Property Outbound Payment Method Line"
+msgstr "Dòng phương thức thanh toán tiền ra"
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_color__rainbow
+msgid "Rainbow"
+msgstr "Cầu vồng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__ref
+msgid "Reference"
+msgstr "Tham chiếu"
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_pet_archive__archive_reason__rehomed
+msgid "Rehomed"
+msgstr "Đã được nhận nuôi"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__parent_id
+msgid "Related Company"
+msgstr "Công ty liên quan"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__partner_id
+msgid "Related Partner"
+msgstr "Đối tác liên quan"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__activity_user_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__activity_user_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__activity_user_id
+msgid "Responsible User"
+msgstr "Người phụ trách"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__retirement_date
+msgid "Retirement Date"
+msgstr "Ngày ngừng sử dụng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__retirement_reason
+msgid "Retirement Reason"
+msgstr "Lý do ngừng sử dụng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__rtc_session_ids
+msgid "Rtc Session"
+msgstr "Phiên RTC"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__message_has_sms_error
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__message_has_sms_error
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Lỗi gửi SMS"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__user_id
+msgid "Salesperson"
+msgstr "Nhân viên kinh doanh"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__phone_sanitized
+msgid "Sanitized Number"
+msgstr "Số đã chuẩn hóa"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__self
+msgid "Self"
+msgstr "Tự thân"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__use_partner_credit_limit
+msgid "Set a value greater than 0.0 to activate a credit limit check"
+msgstr "Đặt giá trị lớn hơn 0.0 để kích hoạt kiểm tra hạn mức tín dụng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__partner_share
+msgid "Share Partner"
+msgstr "Đối tác chia sẻ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_species__short_note
+msgid "Short Note"
+msgstr "Ghi chú ngắn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__show_credit_limit
+msgid "Show Credit Limit"
+msgstr "Hiển thị hạn mức tín dụng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__sibling_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__sibling_ids
+msgid "Siblings"
+msgstr "Anh chị em"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__signup_type
+msgid "Signup Token Type"
+msgstr "Loại token đăng ký"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__size
+msgid "Size WxHxL"
+msgstr "Kích thước RxCxD"
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_pet_archive__archive_reason__sold
+msgid "Sold"
+msgstr "Đã bán"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__species_id
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__species_id
+msgid "Species"
+msgstr "Loài"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__species_name
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__species_name
+msgid "Species Name"
+msgstr "Tên loài"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__specific_property_product_pricelist
+msgid "Specific Property Product Pricelist"
+msgstr "Bảng giá sản phẩm riêng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__state
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__state
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__state_id
+msgid "State"
+msgstr "Trạng thái"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__application_statistics
+msgid "Stats"
+msgstr "Thống kê"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__activity_state
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__activity_state
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Trạng thái dựa trên các hoạt động\n"
+"Quá hạn: Ngày đến hạn đã trôi qua\n"
+"Hôm nay: Hoạt động diễn ra hôm nay\n"
+"Đã lên kế hoạch: Hoạt động trong tương lai."
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__street
+msgid "Street"
+msgstr "Đường"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__street2
+msgid "Street2"
+msgstr "Đường 2"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__supplier_rank
+msgid "Supplier Rank"
+msgstr "Hạng nhà cung cấp"
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_pet_form_view_plus_inherit
+msgid "System Params"
+msgstr "Tham số hệ thống"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__category_id
+msgid "Tags"
+msgstr "Thẻ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__vat
+msgid "Tax ID"
+msgstr "Mã số thuế"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__vat_label
+msgid "Tax ID Label"
+msgstr "Nhãn mã số thuế"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+"Mã quốc gia ISO gồm hai ký tự. \n"
+"Bạn có thể dùng trường này để tìm kiếm nhanh."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__vat
+msgid ""
+"The Tax Identification Number. Values here will be validated based on the "
+"country format. You can use '/' to indicate that the partner is not subject "
+"to tax."
+msgstr "Mã số thuế. Giá trị nhập tại đây sẽ được kiểm tra theo định dạng của từng quốc gia. Bạn có thể dùng '/' để cho biết đối tác không thuộc diện chịu thuế."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__property_account_position_id
+msgid ""
+"The fiscal position determines the taxes/accounts used for this contact."
+msgstr "Vị thế tài chính quyết định các thuế/tài khoản sử dụng cho liên hệ này."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__user_id
+msgid "The internal user in charge of this contact."
+msgstr "Người dùng nội bộ phụ trách liên hệ này."
+#. module: petshop_plus
+#. odoo-python
+#: code:addons/petshop_plus/models/petshop_cage.py:0
+msgid ""
+"The number of pets in cage '%(cage)s' (%(pets)d) exceeds its configured "
+"capacity (%(capacity)d)."
+msgstr "Số thú cưng trong chuồng '%(cage)s' (%(pets)d) vượt sức chứa đã cấu hình (%(capacity)d)."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__pos_order_count
+msgid "The number of point of sales orders related to this customer"
+msgstr "Số đơn hàng điểm bán liên quan đến khách hàng này"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__company_registry
+msgid ""
+"The registry number of the company. Use it if it is different from the Tax "
+"ID. It must be unique across all partners of a same country"
+msgstr "Số đăng ký kinh doanh của công ty. Sử dụng khi khác với Mã số thuế. Phải là duy nhất trong tất cả đối tác của cùng một quốc gia"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__property_stock_customer
+msgid ""
+"The stock location used as destination when sending goods to this contact."
+msgstr "Địa điểm kho dùng làm đích khi gửi hàng đến liên hệ này."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__property_stock_supplier
+msgid ""
+"The stock location used as source when receiving goods from this contact."
+msgstr "Địa điểm kho dùng làm nguồn khi nhận hàng từ liên hệ này."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__main_user_id
+msgid ""
+"There can be several users related to the same partner. When a single user "
+"is needed, this field attempts to find the most appropriate one."
+msgstr "Một đối tác có thể liên quan đến nhiều người dùng. Khi cần một người dùng duy nhất, trường này cố gắng tìm người phù hợp nhất."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__email_normalized
+msgid ""
+"This field is used to search on email address as the primary email field can"
+" contain more than strictly an email address."
+msgstr "Trường này dùng để tìm kiếm theo địa chỉ email vì trường email chính có thể chứa nhiều hơn một địa chỉ email thuần túy."
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__tz
+msgid "Timezone"
+msgstr "Múi giờ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__tz_offset
+msgid "Timezone offset"
+msgstr "Độ lệch múi giờ"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__total_invoiced
+msgid "Total Invoiced"
+msgstr "Tổng đã xuất hóa đơn"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__debit
+msgid "Total Payable"
+msgstr "Tổng phải trả"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_species__total_pets
+msgid "Total Pets"
+msgstr "Tổng số thú cưng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__credit
+msgid "Total Receivable"
+msgstr "Tổng phải thu"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__credit
+msgid "Total amount this customer owes you."
+msgstr "Tổng số tiền khách hàng này còn nợ bạn."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__debit
+msgid "Total amount you have to pay to this vendor."
+msgstr "Tổng số tiền bạn phải trả cho nhà cung cấp này."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_species__total_pets
+msgid "Total number of pets currently linked to this species."
+msgstr "Tổng số thú cưng hiện được liên kết với loài này."
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_type__toy
+msgid "Toy"
+msgstr "Đồ chơi"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__toy_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__toy_ids
+msgid "Toys"
+msgstr "Đồ chơi"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__souvenir_type
+msgid "Type"
+msgstr "Loại"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__activity_exception_decoration
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__activity_exception_decoration
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Loại hoạt động ngoại lệ trên bản ghi."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__peppol_endpoint
+msgid ""
+"Unique identifier used by the BIS Billing 3.0 and its derivatives, also "
+"known as 'Endpoint ID'."
+msgstr "Định danh duy nhất được dùng bởi BIS Billing 3.0 và các dẫn xuất của nó, còn được gọi là 'Endpoint ID'."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__barcode
+msgid "Use a barcode to identify this contact."
+msgstr "Sử dụng mã vạch để xác định liên hệ này."
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__property_product_pricelist
+msgid "Used for sales to the current partner"
+msgstr "Dùng cho bán hàng đến đối tác hiện tại"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__user_ids
+msgid "Users"
+msgstr "Người dùng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet__is_vaccinated
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__is_vaccinated
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__is_vaccinated
+msgid "Vaccinated"
+msgstr "Đã tiêm phòng"
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_pet_form_view_plus_inherit
+msgid "Vaccination"
+msgstr "Tiêm phòng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet__vaccine_note
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__vaccine_note
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__vaccine_note
+msgid "Vaccine Note"
+msgstr "Ghi chú vaccine"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__vaccine_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__vaccine_ids
+msgid "Vaccines"
+msgstr "Vaccine"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_stock_supplier
+msgid "Vendor Location"
+msgstr "Địa điểm nhà cung cấp"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__property_supplier_payment_term_id
+msgid "Vendor Payment Terms"
+msgstr "Điều khoản thanh toán của nhà cung cấp"
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_cage_form_view_plus_inherit
+msgid "Verify Capacity"
+msgstr "Kiểm tra sức chứa"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__website
+msgid "Website Link"
+msgstr "Liên kết website"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__website_message_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__website_message_ids
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__website_message_ids
+msgid "Website Messages"
+msgstr "Tin nhắn website"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_pet_archive__website_message_ids
+#: model:ir.model.fields,help:petshop_plus.field_petshop_souvenir__website_message_ids
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__website_message_ids
+msgid "Website communication history"
+msgstr "Lịch sử liên lạc qua website"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__weight
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__weight
+msgid "Weight (kg)"
+msgstr "Cân nặng (kg)"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__weight_pound
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__weight_pound
+msgid "Weight (lbs)"
+msgstr "Cân nặng (lbs)"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_pet_archive__weight_category
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_souvenir__weight_category
+msgid "Weight Category"
+msgstr "Phân loại cân nặng"
+#. module: petshop_plus
+#: model:mail.template,subject:petshop_plus.email_template_pet_welcome
+msgid "Welcome! {{ object.name }} has been registered"
+msgstr "Chào mừng! {{ object.name }} đã được đăng ký"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__tz
+msgid ""
+"When printing documents and exporting/importing data, time values are computed according to this timezone.\n"
+"If the timezone is not set, UTC (Coordinated Universal Time) is used.\n"
+"Anywhere else, time values are computed according to the time offset of your web client."
+msgstr ""
+"Khi in tài liệu và xuất/nhập dữ liệu, giá trị thời gian được tính theo múi giờ này.\n"
+"Nếu không đặt múi giờ, UTC (Giờ phối hợp quốc tế) sẽ được sử dụng.\n"
+"Ở mọi nơi khác, giá trị thời gian được tính theo độ lệch múi giờ của trình duyệt web của bạn."
+#. module: petshop_plus
+#: model:ir.model.fields.selection,name:petshop_plus.selection__petshop_souvenir__souvenir_color__white
+msgid "White"
+msgstr "Trắng"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_cage_archive__width
+msgid "Width (m)"
+msgstr "Chiều rộng (m)"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_cage_archive__size
+msgid "Width (m) x Height (m) x Length (m)"
+msgstr "Chiều rộng (m) x Chiều cao (m) x Chiều dài (m)"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__zip
+msgid "Zip"
+msgstr "Mã bưu điện"
+#. module: petshop_plus
+#: model:ir.model.fields,help:petshop_plus.field_petshop_staff__days_sales_outstanding
+msgid ""
+"[(Total Receivable/Total Revenue) * number of days since the first invoice] "
+"for this customer"
+msgstr "[(Tổng phải thu / Tổng doanh thu) * số ngày kể từ hóa đơn đầu tiên] của khách hàng này"
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.report_petshop_pet_document_inherit
+msgid "[X] No"
+msgstr "[X] Không"
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.report_petshop_pet_document_inherit
+msgid "[✓] Yes"
+msgstr "[✓] Có"
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.petshop_species_form_view_plus_inherit
+msgid "e.g., Small furry companion"
+msgstr "vd., Bạn bông nhỏ xinh"
+#. module: petshop_plus
+#: model:ir.model.fields,field_description:petshop_plus.field_petshop_staff__invoice_edi_format
+msgid "eInvoice format"
+msgstr "Định dạng hóa đơn điện tử"
+#. module: petshop_plus
+#. odoo-python
+#: code:addons/petshop_plus/models/petshop_pet.py:0
+msgid "web.base.url: %(url)s | database.create_date: %(date)s"
+msgstr "web.base.url: %(url)s | database.create_date: %(date)s"
+#. module: petshop_plus
+#: model_terms:ir.ui.view,arch_db:petshop_plus.report_petshop_pet_document_inherit
+msgid "💉 Vaccine information"
+msgstr "💉 Thông tin vaccine"
