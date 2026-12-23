@@ -3,6 +3,10 @@ from odoo import api, fields, models, _
 from odoo.exceptions import UserError, ValidationError
 import datetime
 
+# Declare _logger
+import logging
+_logger = logging.getLogger(__name__)
+
 class PetshopPet(models.Model):
     _name = "petshop.pet"
     _inherit = ['mail.thread', 'mail.activity.mixin']   # add the mail mixins
@@ -382,3 +386,20 @@ class PetshopPet(models.Model):
             email_values = {}
             email_values['email_to'] = self.env.user.email
             template.send_mail(pet.id, force_send=True, email_values=email_values)
+
+    @api.model
+    def cron_check_vaccine_reminder(self):
+        """Daily cron: schedule a to-do activity for every unvaccinated pet."""
+        _logger.info("Petshop cron: vaccine check started")
+        unvaccinated = self.search([
+            ('is_alive', '=', True),
+            ('is_vaccinated', '=', False),
+        ])
+        for pet in unvaccinated:
+            pet.activity_schedule(
+                'mail.mail_activity_data_todo',
+                summary=f"Vaccine reminder: {pet.name}",
+                note="This pet has no vaccine record yet. Please book an appointment.",
+            )
+        _logger.info("Petshop cron: processed %d pets", len(unvaccinated))
+        return True
