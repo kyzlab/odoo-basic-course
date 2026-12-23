@@ -13,6 +13,7 @@
         'data/mail_template.xml',         # EXERCISE (Mail 2): welcome email template
         'data/cron_count_alive_pets.xml',          # EXERCISE (Scheduled Action 1): hourly cron
         'data/automation_vaccine_activity.xml',    # EXERCISE (Scheduled Action 2): on_create rule + server action
+        'data/cron_vaccine_reminder.xml',   # add this line
         'views/petshop_pet_views.xml',   # <- add view file
         'views/petshop_species_views.xml',
         'views/petshop_cage_views.xml',

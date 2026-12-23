@@ -19,6 +19,7 @@
         'security/petshop_security.xml',
         'security/ir.model.access.csv',
         'data/mail_template.xml',
+        'data/cron_vaccine_reminder.xml',   # add this line
         #'data/petshop_data.xml',          # ← sample data records
         'views/report_petshop_pet.xml',      # QWeb template BEFORE the report action
         'views/report_petshop_species.xml',  # EXERCISE (Report 1): species QWeb template
