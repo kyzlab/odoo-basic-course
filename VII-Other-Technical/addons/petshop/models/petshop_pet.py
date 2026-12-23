@@ -403,3 +403,18 @@ class PetshopPet(models.Model):
             )
         _logger.info("Petshop cron: processed %d pets", len(unvaccinated))
         return True
+
+    def action_check_config(self):
+        """Read system parameters from code."""
+        params = self.env['ir.config_parameter'].sudo()
+        # get_param(key, default) returns `default` when the key does not exist
+        web_base_url = params.get_param('web.base.url', default='http://localhost:8069')
+        _logger.info(f"action_check_config > web_base_url: {web_base_url}")
+        return {"web_base_url": web_base_url}
+
+    def action_sync_api_token(self):
+        """Store a token fetched from an external service."""
+        params = self.env['ir.config_parameter'].sudo()
+        api_token_value = '34534j5lkjol3hjoh345pasdf'  # example token from a third-party service
+        params.set_param('petshop.api_token', api_token_value)
+        return api_token_value

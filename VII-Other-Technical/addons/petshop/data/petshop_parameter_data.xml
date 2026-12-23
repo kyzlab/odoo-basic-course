@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- noupdate="1": keep admin's manual edits on module upgrade -->
+    <data noupdate="1">
+        <record id="param_petshop_shop_slogan" model="ir.config_parameter">
+            <field name="key">petshop.shop_slogan</field>
+            <field name="value">minhng.info</field>
+        </record>
+        <record id="param_petshop_reminder_days" model="ir.config_parameter">
+            <field name="key">petshop.reminder_days</field>
+            <field name="value">7</field>
+        </record>
+    </data>
+</odoo>
