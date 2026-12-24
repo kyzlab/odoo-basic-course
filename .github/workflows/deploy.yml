@@ -13,7 +13,7 @@ jobs:
 
       - name: Check Python syntax
         run: |
-          find addons/petshop -name "*.py" | xargs python3 -m py_compile
+          find VIII-Production/addons/petshop -name "*.py" | xargs python3 -m py_compile
           echo "Syntax check passed"
 
       - name: Deploy via SSH
@@ -23,7 +23,7 @@ jobs:
           username: ${{ secrets.SERVER_USER }}
           key:      ${{ secrets.SERVER_SSH_KEY }}
           script: |
-            cd /opt/petshop19
+            cd /root/odoo-basic-course
             git pull origin production
             bash build_and_run.sh
             echo "Deployed at $(date)"
