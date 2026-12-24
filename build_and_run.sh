@@ -4,6 +4,8 @@ set -e
 
 COMPOSE_FILE="docker-compose.yml"
 
+cd VIII-Production
+
 echo "=== Stopping old containers ==="
 docker-compose -f "$COMPOSE_FILE" down 2>/dev/null || true
 
