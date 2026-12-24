@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="report_petshop_pet_document_inherit"
+                  inherit_id="petshop.report_petshop_pet_document">
+            <xpath expr="//table" position="after">
+                <div style="margin-top:12px; padding:10px; background:#f0f8ff; border-radius:4px;">
+                    <h4>💉 Vaccine information</h4>
+                    <p><b>Is Vaccinated:</b>
+                        <t t-if="o.is_vaccinated">[✓] Yes</t>
+                        <t t-else="">[X] No</t>
+                    </p>
+                    <p t-if="o.vaccine_note"><b>Vaccine Note:</b> <span t-field="o.vaccine_note"/></p>
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>

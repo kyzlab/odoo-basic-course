@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>        
+        <record model="ir.module.category" id="module_category_petshop">
+            <field name="name">Petshop</field>
+            <field name="sequence">20</field>
+        </record>
+
+        <record model="res.groups.privilege" id="res_groups_privilege_petshop">
+            <field name="name">Pet Shop</field>
+            <field name="sequence">100</field>
+            <field name="category_id" ref="petshop.module_category_petshop"/>
+        </record>
+
+        <!-- Staff: read-only access -->
+        <record id="group_petshop_user" model="res.groups">
+            <field name="name">Petshop Staff</field>
+            <field name="sequence">10</field>
+            <field name="comment">Read-only access.</field>
+            <field name="privilege_id" ref="res_groups_privilege_petshop"/>
+            <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+        </record>
+
+        <!-- Manager: inherits all Staff rights, adds write and create -->
+        <record id="group_petshop_manager" model="res.groups">
+            <field name="name">Petshop Manager</field>
+            <field name="sequence">30</field>
+            <field name="comment">Managing access, excluding delete right.</field>
+            <field name="privilege_id" ref="res_groups_privilege_petshop"/>
+            <field name="implied_ids" eval="[(4, ref('petshop.group_petshop_user'))]"/>
+        </record>
+
+        <!-- Director: inherits all Manager rights, adds unlink -->
+        <record id="group_petshop_super_manager" model="res.groups">
+            <field name="name">Petshop Director</field>
+            <field name="sequence">50</field>
+            <field name="comment">Full access, including configuration rights.</field>
+            <field name="privilege_id" ref="res_groups_privilege_petshop"/>
+            <field name="implied_ids" eval="[(4, ref('petshop.group_petshop_manager'))]"/>
+            <field name="user_ids" eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"/>
+        </record>
+
+        <!-- Record rule: Manager sees only pets they created -->
+        <record id="rule_petshop_manager_own_pets" model="ir.rule">
+            <field name="name">Petshop Manager - Own pets only</field>
+            <field name="model_id" ref="model_petshop_pet"/>
+            <field name="domain_force">['|', ('create_uid', '=', user.id), ('create_uid', '=', False)]</field>
+            <field name="groups" eval="[(4, ref('petshop.group_petshop_manager'))]"/>
+        </record>
+
+        <!-- Record rule: Staff sees only alive pets (read only) -->
+        <record id="rule_petshop_user_alive_only" model="ir.rule">
+            <field name="name">Petshop Staff - Alive pets only</field>
+            <field name="model_id" ref="model_petshop_pet"/>
+            <field name="domain_force">[('is_alive', '=', True)]</field>
+            <field name="groups" eval="[(4, ref('petshop.group_petshop_user'))]"/>
+            <field name="perm_read" eval="1"/>
+            <field name="perm_write" eval="0"/>
+            <field name="perm_create" eval="0"/>
+            <field name="perm_unlink" eval="0"/>
+        </record>
+
+        <!-- ================================================================ -->
+        <!-- EXERCISE (Access Rights): permission scheme for petshop.species -->
+        <!-- ================================================================ -->
+
+        <!-- EXERCISE: in Odoo 19 groups belong to a res.groups.privilege,
+             and the privilege belongs to the module category -->
+        <record model="res.groups.privilege" id="res_groups_privilege_species">
+            <field name="name">Petshop Species</field>
+            <field name="sequence">101</field>
+            <field name="category_id" ref="petshop.module_category_petshop"/>
+        </record>
+
+        <!-- Species User: read-only tier -->
+        <record id="group_species_user" model="res.groups">
+            <field name="name">Species User</field>
+            <field name="sequence">10</field>
+            <field name="comment">Read-only access on species.</field>
+            <field name="privilege_id" ref="res_groups_privilege_species"/>
+            <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+        </record>
+
+        <!-- Species Manager: inherits Species User, adds write -->
+        <record id="group_species_manager" model="res.groups">
+            <field name="name">Species Manager</field>
+            <field name="sequence">30</field>
+            <field name="comment">Read and write on species, no create or delete.</field>
+            <field name="privilege_id" ref="res_groups_privilege_species"/>
+            <field name="implied_ids" eval="[(4, ref('petshop.group_species_user'))]"/>
+        </record>
+
+        <!-- Species Admin: inherits Species Manager, full permissions on the model -->
+        <record id="group_species_admin" model="res.groups">
+            <field name="name">Species Admin</field>
+            <field name="sequence">50</field>
+            <field name="comment">Full access on species, including rare ones.</field>
+            <field name="privilege_id" ref="res_groups_privilege_species"/>
+            <field name="implied_ids" eval="[(4, ref('petshop.group_species_manager'))]"/>
+        </record>
+
+        <!-- EXERCISE: non-admin tiers only see non-rare species records -->
+        <record id="rule_species_not_rare" model="ir.rule">
+            <field name="name">Species User/Manager - Non-rare species only</field>
+            <field name="model_id" ref="model_petshop_species"/>
+            <field name="domain_force">[('is_rare', '=', False)]</field>
+            <field name="groups" eval="[(4, ref('petshop.group_species_user')), (4, ref('petshop.group_species_manager'))]"/>
+        </record>
+
+        <!-- EXERCISE: ...and only pets belonging to non-rare species.
+             Pets without a species stay visible ('species_id', '=', False). -->
+        <record id="rule_species_pet_not_rare" model="ir.rule">
+            <field name="name">Species User/Manager - Pets of non-rare species only</field>
+            <field name="model_id" ref="model_petshop_pet"/>
+            <field name="domain_force">['|', ('species_id', '=', False), ('species_id.is_rare', '=', False)]</field>
+            <field name="groups" eval="[(4, ref('petshop.group_species_user')), (4, ref('petshop.group_species_manager'))]"/>
+        </record>
+    </data>
+</odoo>

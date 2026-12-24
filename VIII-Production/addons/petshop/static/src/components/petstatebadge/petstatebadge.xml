@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="petshop.PetStateBadge">
+        <!--
+            EXERCISE 2: editable badge.
+            While "editing" and not readonly → render a <select> dropdown.
+            Click on the badge (when not readonly) → switch to the dropdown.
+        -->
+        <select t-if="state.editing"
+            class="form-select form-select-sm pet_state_badge_select"
+            t-on-change="onSelectChange"
+            t-on-blur="stopEditing">
+            <option t-foreach="stateOptions" t-as="opt" t-key="opt.value"
+                t-att-value="opt.value"
+                t-att-selected="opt.value === currentValue"
+                t-out="opt.label"/>
+        </select>
+        <span t-else=""
+            t-att-class="'badge rounded-pill bg-' + badgeConfig.color
+                + (!props.readonly ? ' pet_state_badge_editable' : '')"
+            t-att-title="props.readonly ? '' : 'Click to change'"
+            t-on-click="startEditing">
+            <t t-out="badgeConfig.label"/>
+        </span>
+    </t>
+</templates>

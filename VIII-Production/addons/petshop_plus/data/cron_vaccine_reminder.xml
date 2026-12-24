@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Automation Rule: trigger and filtering conditions -->
+        <record id="rule_notify_on_vaccinated" model="base.automation">
+            <field name="name">Petshop: Notify when vaccination is completed</field>
+            <field name="model_id" ref="model_petshop_pet"/>
+            <field name="trigger">on_create_or_write</field>
+            <field name="filter_pre_domain">[('is_vaccinated', '=', False)]</field>
+            <field name="filter_domain">[('is_vaccinated', '=', True)]</field>
+        </record>
+
+        <!-- Server action executed when the rule matches -->
+        <record id="action_notify_on_vaccinated" model="ir.actions.server">
+            <field name="name">Petshop: Post vaccination message</field>
+            <field name="model_id" ref="model_petshop_pet"/>
+            <field name="base_automation_id" ref="rule_notify_on_vaccinated"/>
+            <field name="usage">base_automation</field>
+            <field name="state">code</field>
+            <field name="code">
+for record in records:
+    record.message_post(
+        body=f"{record.name} has been fully vaccinated!",
+        message_type='comment',
+    )
+            </field>
+        </record>
+    </data>
+</odoo>

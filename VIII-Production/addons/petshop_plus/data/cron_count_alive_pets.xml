@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- EXERCISE (Scheduled Action 1): hourly cron, counts alive pets and only logs.
+             The method is implemented in petshop_plus/models/petshop_pet.py
+             (cron_count_alive_pets). model_petshop_pet is an external ID
+             declared by the petshop addon, so it needs the module prefix here. -->
+        <record id="cron_count_alive_pets" model="ir.cron">
+            <field name="name">Petshop: Hourly alive pets counter</field>
+            <field name="model_id" ref="petshop.model_petshop_pet"/>
+            <field name="user_id" ref="base.user_root"/>
+            <field name="interval_number">1</field>
+            <field name="interval_type">hours</field>
+            <field name="active" eval="True"/>
+            <field name="priority">10</field>
+            <field name="state">code</field>
+            <field name="code">model.cron_count_alive_pets()</field>
+        </record>
+    </data>
+</odoo>

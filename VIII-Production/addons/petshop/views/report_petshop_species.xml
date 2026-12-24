@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- EXERCISE (Report 1): PDF report for petshop.species -->
+        <template id="report_petshop_species_document">
+            <t t-set="o" t-value="o.with_context(lang=lang)"/>
+            <div style="padding:24px; font-family:Arial,sans-serif;">
+                <h2><span t-field="o.name"/></h2>
+                <hr/>
+                <table style="width:100%; border-collapse:collapse;">
+                    <tr><td style="font-weight:bold; width:35%;">Habitat</td>
+                        <td><span t-field="o.environment"/></td></tr>
+                    <tr><td style="font-weight:bold;">Rare Species</td>
+                        <td>
+                            <t t-if="o.is_rare">[✓] Yes</t>
+                            <t t-else="">[X] No</t>
+                        </td></tr>
+                </table>
+                <h4 style="margin-top:16px;">Pets</h4>
+                <!-- List the pets of this species via the pet_ids one2many -->
+                <table t-if="o.pet_ids" border="1" cellpadding="6"
+                    style="width:100%; border-collapse:collapse;">
+                    <thead>
+                        <tr style="background:#f2f2f2;">
+                            <th>Name</th>
+                            <th>Gender</th>
+                            <th>Age</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <t t-foreach="o.pet_ids" t-as="pet">
+                            <tr>
+                                <td><span t-field="pet.name"/></td>
+                                <td><span t-field="pet.gender"/></td>
+                                <td><span t-field="pet.age"/></td>
+                            </tr>
+                        </t>
+                    </tbody>
+                </table>
+                <p t-else="">No pets recorded for this species.</p>
+            </div>
+        </template>
+
+        <template id="report_petshop_species">
+            <t t-call="web.html_container">
+                <t t-foreach="docs" t-as="o">
+                    <t t-set="lang" t-value="o.create_uid.lang"/>
+                    <t t-call="petshop.report_petshop_species_document" t-lang="lang"/>
+                </t>
+            </t>
+        </template>
+    </data>
+</odoo>

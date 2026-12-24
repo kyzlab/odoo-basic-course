@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- EXERCISE (Scheduled Action 2): when a petshop.pet is created,
+             schedule a To-Do activity reminding to vaccinate within 7 days. -->
+
+        <!-- Automation Rule: trigger only (all newly created pets) -->
+        <record id="rule_vaccine_activity_on_create" model="base.automation">
+            <field name="name">Petshop: Vaccine To-Do on pet creation</field>
+            <field name="model_id" ref="petshop.model_petshop_pet"/>
+            <field name="trigger">on_create</field>
+        </record>
+
+        <!-- Server action executed when the rule matches.
+             In server action code, `datetime` is the Python stdlib module
+             and `records` is the recordset just created; date_deadline is a
+             Date field, hence the .date() conversion. -->
+        <record id="action_vaccine_activity_on_create" model="ir.actions.server">
+            <field name="name">Petshop: Schedule vaccine activity</field>
+            <field name="model_id" ref="petshop.model_petshop_pet"/>
+            <field name="base_automation_id" ref="rule_vaccine_activity_on_create"/>
+            <field name="usage">base_automation</field>
+            <field name="state">code</field>
+            <field name="code">
+for record in records:
+    record.activity_schedule(
+        'mail.mail_activity_data_todo',
+        summary=f"Vaccine reminder: {record.name}",
+        note="This pet was just registered. Please book its first vaccine shot within 7 days.",
+        date_deadline=(datetime.datetime.now() + datetime.timedelta(days=7)).date(),
+    )
+            </field>
+        </record>
+    </data>
+</odoo>

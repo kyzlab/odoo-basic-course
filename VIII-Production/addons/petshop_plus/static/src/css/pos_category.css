@@ -1,0 +1,5 @@
+/* Bold and underline the category name in the POS category bar */
+button.category-button span {
+    font-weight: bold;
+    text-decoration: underline;
+}

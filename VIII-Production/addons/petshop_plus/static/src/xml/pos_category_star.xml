@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Exercise 2: add a span showing "*" right after the category name
+    in the POS category bar, via QWeb template inheritance.
+
+    - t-inherit="point_of_sale.CategorySelector": the original template to modify
+    - t-inherit-mode="extension": modify the original template in place, no t-name needed
+    - hasclass('category-button'): select the button by class, safer than comparing @class
+    - position="after": insert the new span right after the span holding the category name
+-->
+<templates id="template" xml:space="preserve">
+    <t t-inherit="point_of_sale.CategorySelector" t-inherit-mode="extension">
+        <xpath expr="//button[hasclass('category-button')]//span" position="after">
+            <span class="ps-1 text-danger">*</span>
+        </xpath>
+    </t>
+</templates>
