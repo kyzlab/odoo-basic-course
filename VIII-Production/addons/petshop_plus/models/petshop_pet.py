@@ -104,3 +104,34 @@ class PetshopPetPlus(models.Model):
                 'sticky': False,
             },
         }
+
+    # -------------------------------------------------------------
+    # | EXERCISE (SQL Optimization)
+    # -------------------------------------------------------------
+    def get_top_species_sql(self):
+        """EXERCISE (SQL 1): return the top 3 species with the most pets,
+        raw SQL JOIN + GROUP BY + LIMIT. No parameters needed: the query
+        contains no user input.
+        Note: s.name is a translated (JSONB) column, so dictfetchall()
+        returns the full language dict, e.g. {'en_US': 'Dog'}, matching
+        the pet name output in the guide's shell example."""
+        query = """
+            SELECT s.id, s.name AS species, COUNT(p.id) AS pet_count
+            FROM   petshop_species s
+            LEFT JOIN petshop_pet p ON p.species_id = s.id
+            GROUP  BY s.id, s.name
+            ORDER  BY pet_count DESC
+            LIMIT  3
+        """
+        self.env.cr.execute(query)
+        return self.env.cr.dictfetchall()
+
+    def get_species_gender_stats_orm(self):
+        """EXERCISE (SQL 2): count pets per (species_id, gender) in one
+        single formatted_read_group call. Each result row carries the
+        grouped values plus '__count'."""
+        return self.formatted_read_group(
+            domain=[],
+            groupby=['species_id', 'gender'],
+            aggregates=['__count'],
+        )
