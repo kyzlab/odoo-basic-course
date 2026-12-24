@@ -418,3 +418,48 @@ class PetshopPet(models.Model):
         api_token_value = '34534j5lkjol3hjoh345pasdf'  # example token from a third-party service
         params.set_param('petshop.api_token', api_token_value)
         return api_token_value
+
+    def get_top_heavy_pets_sql(self):
+        """Return top 5 heaviest alive pets with species name using raw SQL."""
+        query = """
+            SELECT p.id, p.name, p.weight, s.name AS species_name
+            FROM   petshop_pet p
+            LEFT JOIN petshop_species s ON p.species_id = s.id
+            WHERE  p.is_alive = TRUE
+            ORDER  BY p.weight DESC
+            LIMIT  5
+        """
+        self.env.cr.execute(query)        # no params needed here: no user input
+        return self.env.cr.dictfetchall()
+
+    def get_species_stats_sql(self):
+        """Return count and avg weight per species using raw SQL JOIN + GROUP BY."""
+        query = """
+            SELECT
+                s.name           AS species,
+                COUNT(p.id)      AS pet_count,
+                ROUND(AVG(p.weight)::numeric, 2) AS avg_weight
+            FROM   petshop_species s
+            LEFT JOIN petshop_pet p ON p.species_id = s.id
+            GROUP  BY s.id, s.name
+            ORDER  BY pet_count DESC
+        """
+        self.env.cr.execute(query)
+        return self.env.cr.dictfetchall()
+
+    def get_heavy_pets_orm(self):
+        """Return the 20 heaviest alive pets using search_read."""
+        return self.search_read(
+            domain=[('is_alive', '=', True)],
+            fields=['name', 'weight', 'gender'],
+            order='weight desc',
+            limit=20,
+        )
+
+    def get_species_stats_orm(self):
+        """Aggregate pets per species with the ORM (no raw SQL)."""
+        return self.formatted_read_group(
+            domain=[('is_alive', '=', True)],
+            groupby=['species_id'],
+            aggregates=['weight:avg', '__count'],
+        )
