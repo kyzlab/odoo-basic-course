@@ -20,7 +20,7 @@ services:
       # - "20019:8072" # live chat
     tty: true
     #command: --
-    command: --database=VIII-Production --init=petshop,petshop --update=petshop,petshop --with-demo
+    command: --database=VIII-Production --init=petshop,petshop_plus --update=petshop,petshop_plus --with-demo
     environment:
       - HOST=db
       - USER=odoo
